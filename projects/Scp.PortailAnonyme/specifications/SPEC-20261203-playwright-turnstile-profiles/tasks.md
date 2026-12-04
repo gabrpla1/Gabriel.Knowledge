@@ -17,7 +17,7 @@
 - **Objectif :** rendre au widget la clé publique correspondant au profil Playwright demandé, uniquement en `Development`.
 - **Périmètre :** `ClesTestTurnstile`, `AntiRobotTagHelper`, tests unitaires associés; aucune configuration.
 - **Entrées :** TASK-00 validée; mapping des cinq profils du README.
-- **Résultat attendu :** profils P1–P5 allowlistés; sélection permise seulement en `Development` lorsque le mode test est déjà actif au démarrage; profil inconnu ou condition non satisfaite → fournisseur existant.
+- **Résultat attendu :** les cinq profils descriptifs sont allowlistés; sélection permise seulement en `Development` lorsque le mode test est déjà actif au démarrage; profil inconnu ou condition non satisfaite → fournisseur existant.
 - **Validation :** TDD rouge puis vert; tests unitaires couvrant chaque profil, valeur inconnue, mode inactif et environnement non autorisé.
 - **Propriétaire :** dev-backend.
 - **Dépendance :** TASK-00.
@@ -56,7 +56,7 @@
 - **Objectif :** simplifier les deux POST de contrôle, vérifier leur refus serveur et documenter leur exécution intégrée à la suite locale `Development`.
 - **Périmètre :** scénarios E2E-04/-05 de `tests/anti-robot.spec.ts`; aucun autre POST métier.
 - **Entrées :** TASK-00 validée; `Development`; mode test actif au démarrage; connexion de Development au CRM `Unitaire` confirmée par l’utilisateur le 2026-12-03.
-- **Résultat attendu :** aucun flag CRM; précontrôle d’origine loopback et de sitekey P1; E2E-04 envoie un jeton absent et E2E-05 un jeton supérieur à la limite serveur de 2048 caractères; l’antiforgery est conservé et les deux réponses montrent le refus avant traitement métier.
+- **Résultat attendu :** aucun flag CRM; précontrôle d’origine loopback et du profil `VisibleSuccess`; E2E-04 envoie un jeton absent et E2E-05 un jeton supérieur à la limite serveur de 2048 caractères; l’antiforgery est conservé et les deux réponses montrent le refus avant traitement métier.
 - **Validation :** vérification statique que seuls ces deux tests autorisent un POST unique vers le formulaire; découverte Playwright; tests non-E2E; exécution E2E contre l’instance locale `Development`/CRM `Unitaire` après résolution du précédent échec E2E-05.
 - **Propriétaire :** dev-frontend / qa-validator.
 - **Dépendance :** TASK-01 et TASK-02 (réutilisation des helpers Playwright et modification séquencée du même fichier de scénarios).

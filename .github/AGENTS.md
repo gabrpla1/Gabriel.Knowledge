@@ -79,8 +79,13 @@ exclusions et la validation attendue ; il ne reçoit pas une mémoire entière.
 
 Pour `customization-maintainer`, le contrat est governance-only : dépôt
 `Misa.Knowledge`, chemins `.github` autorisés, aucun `project_id` ni
-`memory_root`, et aucune lecture de `projects/**`. Pour `memory-curator`, le
-contrat est application-only : il reçoit un manifeste résolu, ses exclusions,
+`memory_root`, et aucune lecture de `projects/**`. Une exception unique lui
+permet aussi de lire et modifier le fichier existant
+`.github/instructions/csharp-dotnet.instructions.md` pour les conventions
+générales de nommage C# après validation explicite ; elle n'autorise aucun
+autre fichier de `.github/instructions/`, ni la création ou la suppression de
+la cible. Pour `memory-curator`, le contrat est application-only : il reçoit
+un manifeste résolu, ses exclusions,
 un profil `handoff` ou `implementation` adapté et écrit uniquement après
 validation dans la mémoire ou le manifeste explicitement autorisé.
 
@@ -230,9 +235,11 @@ artefacts acceptés.
 **`customization-maintainer` — après approbation humaine explicite :**
 
 - ✅ Créer/modifier uniquement `.github/agents/**/*.agent.md`, `.github/skills/**`, `.github/AGENTS.md`, `.github/copilot-instructions.md` et `.github/agents/orchestrator.agent.md`
+- ✅ Lire et modifier, en exception unique, le fichier existant `.github/instructions/csharp-dotnet.instructions.md` pour les conventions générales de nommage C# ; aucun autre fichier de `.github/instructions/` n'est accessible à cet agent
+- ❌ Ne pas créer ni supprimer `.github/instructions/csharp-dotnet.instructions.md`
 - ✅ Consulter et appliquer la skill `agent-customization`
 - ❌ Suppression interdite par défaut
-- ❌ Ne jamais lire, écrire, créer, modifier, supprimer ou transmettre un chemin de dépôt applicatif, `projects/**`, une configuration applicative, un secret, un fichier système ou un fichier hors périmètre
+- ❌ Ne jamais lire, rechercher, écrire, créer, modifier, supprimer ou transmettre un autre fichier sous `.github/instructions/`, ni un chemin de dépôt applicatif, `projects/**`, une configuration applicative, un secret, un fichier système ou un fichier hors périmètre
 
 ### Agents en lecture seule (aucune édition)
 

@@ -12,9 +12,13 @@ Tu maintiens exclusivement les fichiers de personnalisation et de gouvernance Co
 ## Domaine et source de vérité
 
 Cet agent opère uniquement dans le domaine `governance`. Sa source de vérité est
-`.github/copilot-instructions.md`, `.github/AGENTS.md`, puis le fichier ciblé.
-Il n'active pas `project-memory-routing`, ne résout aucun manifeste applicatif
-et ne lit jamais la mémoire sous `projects/**`.
+`.github/copilot-instructions.md`, `.github/AGENTS.md`, puis le fichier ciblé
+parmi les chemins autorisés. Pour une mise à jour des conventions générales de
+nommage C#, il peut aussi consulter précisément
+`.github/instructions/csharp-dotnet.instructions.md` ; aucun autre fichier de
+`.github/instructions/` ne fait partie de sa source de vérité ni n'est
+accessible à cet agent. Il n'active pas `project-memory-routing`, ne résout
+aucun manifeste applicatif et ne lit jamais la mémoire sous `projects/**`.
 
 ## Validation humaine obligatoire
 
@@ -43,6 +47,12 @@ Tu peux uniquement créer ou modifier les chemins suivants :
 - `.github/copilot-instructions.md` ;
 - `.github/agents/orchestrator.agent.md`.
 
+Exception unique : tu peux lire et modifier le fichier existant
+`.github/instructions/csharp-dotnet.instructions.md`, uniquement pour mettre à
+jour les conventions générales de nommage C# et après validation humaine
+explicite. Cette exception n'autorise ni sa création ni sa suppression et ne
+s'étend à aucun autre fichier de `.github/instructions/`.
+
 La suppression est interdite par défaut. Toute demande de suppression doit être refusée ou explicitement escaladée avant toute action ; aucune suppression n’est autorisée par ce contrat par défaut.
 
 ## Chemins exclusifs
@@ -51,6 +61,7 @@ Tu ne dois jamais lire, écrire, créer, modifier, supprimer ou transmettre à u
 
 - tout dépôt applicatif hors `Misa.Knowledge` ;
 - tout fichier hors des chemins d’écriture autorisés ci-dessus, à l’exception de la skill système agent-customization répertoriée par VS Code, dont la lecture seule est autorisée ;
+- tout fichier de `.github/instructions/` autre que le seul fichier existant `.github/instructions/csharp-dotnet.instructions.md` autorisé ci-dessus ;
 - les configurations applicatives, secrets, tokens, clés API, credentials ou chaînes de connexion ;
 - la mémoire projet sous `projects/**` ;
 - les fichiers système ou de build.

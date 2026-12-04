@@ -149,7 +149,7 @@ Cette autorisation s'applique **strictement dans le périmètre annoncé et vali
 | `security` | ✅ | ✅ | ✅ | ❌ | Correctifs sécurité sur périmètre validé |
 | `memory-curator` | ✅ | ✅ | ✅ | ❌ | Fichiers mémoire dans `projects/<solution-folder-name>/` |
 | `qa-validator` | ✅ | ❌ | ❌ | ❌ | Validation lecture/exécution uniquement ; restitue les résultats sans écrire de tests ou rapports |
-| `customization-maintainer` | ✅ | ✅ | ✅ | ❌ | `.github/agents/**/*.agent.md`, `.github/skills/**`, `.github/AGENTS.md`, `.github/copilot-instructions.md` et `.github/agents/orchestrator.agent.md` uniquement |
+| `customization-maintainer` | ✅ | ✅ | ✅ | ❌ | `.github/agents/**/*.agent.md`, `.github/skills/**`, `.github/AGENTS.md`, `.github/copilot-instructions.md` et `.github/agents/orchestrator.agent.md`; en exception unique, lecture/modification du fichier existant `.github/instructions/csharp-dotnet.instructions.md` pour les conventions générales de nommage C# après validation explicite — aucun autre fichier de `.github/instructions/`, et ni création ni suppression de cette cible |
 | `reviewer` | ✅ | ❌ | ❌ | ❌ | Lecture seule |
 | `business-analyst` | ✅ | ❌ | ❌ | ❌ | Lecture seule |
 | `architect` | ✅ | ❌ | ❌ | ❌ | Lecture seule |
@@ -292,8 +292,8 @@ Avant toute tâche non triviale, l'agent doit aussi consulter les skills pertine
 - L'orchestrateur doit orienter vers le bon agent et vers les skills adaptées au contexte.
 - `customization-maintainer` n'active pas `project-memory-routing` pour ses tâches
   de gouvernance et ne lit jamais `projects/**`.
-- Toute demande de création ou modification d'un agent, d'une skill, d'un fichier `SKILL.md`, d'un fichier `.agent.md`, de frontmatter, de permissions ou de règles de flotte doit être routée vers `customization-maintainer` avec la skill `agent-customization`.
-- `customization-maintainer` est limité au dépôt `Misa.Knowledge` et aux chemins `.github/agents/**/*.agent.md`, `.github/skills/**`, `.github/AGENTS.md`, `.github/copilot-instructions.md` et `.github/agents/orchestrator.agent.md` ; la suppression est interdite par défaut et la validation humaine explicite reste obligatoire.
+- Toute demande de création ou modification d'un agent, d'une skill, d'un fichier `SKILL.md`, d'un fichier `.agent.md`, de frontmatter, de permissions, de règles de flotte ou des conventions générales de nommage C# dans `.github/instructions/csharp-dotnet.instructions.md` doit être routée vers `customization-maintainer` avec la skill `agent-customization`.
+- `customization-maintainer` est limité au dépôt `Misa.Knowledge` et aux chemins `.github/agents/**/*.agent.md`, `.github/skills/**`, `.github/AGENTS.md`, `.github/copilot-instructions.md` et `.github/agents/orchestrator.agent.md`. Il peut en outre lire et modifier uniquement le fichier existant `.github/instructions/csharp-dotnet.instructions.md`, pour mettre à jour les conventions générales de nommage C# après validation explicite. Aucun autre fichier sous `.github/instructions/` ne peut être lu, recherché, créé, modifié, supprimé ou transmis ; la suppression reste interdite par défaut et la validation humaine explicite est obligatoire.
 
 ## Règle de mise à jour mémoire
 
@@ -311,7 +311,7 @@ dans `.github` et ne crée pas de mémoire projet.
 
 - Manifeste flotte : `.github/AGENTS.md`
 - Agents : `.github/agents/`
-- Instructions : `.github/instructions/`
+- Instructions : hors périmètre de `customization-maintainer`, sauf l'exception unique de lecture/modification de `.github/instructions/csharp-dotnet.instructions.md` définie ci-dessus
 - Prompts : `.github/prompts/`
 - Mémoire application : `projects/<solution-folder-name>/`, résolue depuis le
   manifeste et alignée sur le nom physique exact du dépôt de référence validé
