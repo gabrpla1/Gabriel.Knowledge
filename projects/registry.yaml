@@ -1,0 +1,63 @@
+schema_version: "1.0"
+generated_at: "2026-11-06"
+path_base: knowledge-root
+entries:
+  - project_id: scp-portail-anonyme
+    classification: À valider
+    solution_folder_name: Scp.PortailAnonyme
+    memory_root: projects/Scp.PortailAnonyme
+    domain: application
+    path_base: knowledge-root
+    application_prefixes:
+      - ../Misa/Misa/App/Scp/Scp.PortailAnonyme
+      - ../Misa.Phase02/App/Demande/Web/PortailAnonyme
+      - ../Misa.Phase02/Docs/Demande/docs/08-ArchitectureLogicielle/PortailAnonyme
+      - ../Misa.Phase02/Docs/Demande/docs/05-Arbre/Demande/Interfaces
+      - ../Misa.Phase02/Docs/Demande/docs/05-Arbre/Demande/.pages
+      - ../Misa.Phase02/Docs/Demande/docs/05-Arbre/.pages
+      - ../Misa.Phase02/Docs/Demande/docs/03-Contexte/index.md
+    repositories:
+      - name: Scp.PortailAnonyme
+        path: ../Misa/Misa/App/Scp/Scp.PortailAnonyme
+      - name: Misa.Phase02
+        path: ../Misa.Phase02
+    status: migration
+    default_reading_profile: route-only
+  - project_id: scp-portail-authentifie
+    classification: Confirmé
+    solution_folder_name: Scp.PortailAuthentifie.Web
+    memory_root: projects/Scp.PortailAuthentifie.Web
+    domain: application
+    path_base: knowledge-root
+    application_prefixes:
+      - ../Misa/Misa/App/Scp/Scp.PortailAuthentifie.Web
+    status: migration
+    last_verified: "2026-09-10"
+    default_reading_profile: route-only
+  - project_id: scp-demandes
+    classification: À valider
+    solution_folder_name: Scp.Demandes
+    memory_root: projects/Scp.Demandes
+    domain: application
+    path_base: knowledge-root
+    application_prefixes:
+      - ../Misa/Misa/App/Scp/Scp.Demandes
+    status: migration
+    default_reading_profile: diagnostic
+routing:
+  selection: longest-specific-prefix
+  on_ambiguity: fail-closed
+
+validation:
+  required_fields:
+    - schema_version
+    - path_base
+    - entries
+    - entries[].application_prefixes
+  checks:
+    - path_base du registre et path_base de chaque entrée valent exactement knowledge-root.
+    - les application_prefixes du registre correspondent, après normalisation depuis la racine de Misa.Knowledge, aux préfixes déclarés par le manifeste du même project.id (routing.application_prefixes au format canonique, ou le champ de préfixes déjà reconnu dans les formats existants).
+    - si le manifeste déclare application_root ou repositories[].path, vérifier leurs chemins normalisés par rapport au dépôt applicatif enregistré; tout repositories[].scope déclaré vaut application et chaque préfixe reste dans ce dépôt.
+    - solution_folder_name, memory_root et project.id restent inchangés lors de l'alignement des chemins.
+    - une base absente, inconnue ou incohérente entre le registre et un manifeste impose fail-closed.
+  on_failure: fail-closed

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660" font-family="Segoe UI, Arial, sans-serif">
+  <style>
+    .lbl{font-size:12px;fill:#3a4654;font-weight:600}
+    .inp{fill:#ffffff;stroke:#b8c1cc;stroke-width:1}
+    .val{font-size:13px;fill:#1d2b3a}
+    .note{font-size:11px;fill:#5f6b7a}
+    .h{font-size:13px;font-weight:700;fill:#1d2b3a}
+    .t{font-size:12px;fill:#2f3b48}
+    .badge{fill:#f29900}
+    .bt{font-size:11px;font-weight:700;fill:#ffffff}
+  </style>
+  <rect width="1000" height="660" fill="#eef1f4"/>
+  <rect width="1000" height="36" fill="#dfe3e8"/>
+  <circle cx="18" cy="18" r="6" fill="#ff5f57"/>
+  <circle cx="38" cy="18" r="6" fill="#febc2e"/>
+  <circle cx="58" cy="18" r="6" fill="#28c840"/>
+  <rect x="84" y="8" width="556" height="20" rx="10" fill="#ffffff"/>
+  <text x="98" y="22" font-size="11" fill="#5f6b7a">https://portail-anonyme.exemple/DemandeInformationGenerale</text>
+
+  <!-- Formulaire -->
+  <rect x="24" y="52" width="616" height="592" rx="8" fill="#ffffff" stroke="#d5dbe2"/>
+  <text x="48" y="86" font-size="18" font-weight="600" fill="#1d2b3a">Demande d'information générale</text>
+  <text x="48" y="106" class="note">* Champs obligatoires</text>
+
+  <text x="48" y="136" class="lbl">Prénom *</text>
+  <rect x="48" y="142" width="280" height="30" rx="4" class="inp"/>
+  <text x="58" y="162" class="val">Marie</text>
+  <text x="344" y="136" class="lbl">Nom *</text>
+  <rect x="344" y="142" width="272" height="30" rx="4" class="inp"/>
+  <text x="354" y="162" class="val">Tremblay</text>
+  <text x="48" y="196" class="lbl">Courriel *</text>
+  <rect x="48" y="202" width="280" height="30" rx="4" class="inp"/>
+  <text x="58" y="222" class="val">marie.tremblay@exemple.ca</text>
+  <text x="344" y="196" class="lbl">Téléphone *</text>
+  <rect x="344" y="202" width="272" height="30" rx="4" class="inp"/>
+  <text x="354" y="222" class="val">514 555-0123</text>
+  <text x="48" y="256" class="lbl">Code postal *</text>
+  <rect x="48" y="262" width="280" height="30" rx="4" class="inp"/>
+  <text x="58" y="282" class="val">H2X 1Y4</text>
+  <text x="48" y="316" class="lbl">Votre question *</text>
+  <rect x="48" y="322" width="568" height="64" rx="4" class="inp"/>
+  <text x="58" y="344" class="val">Comment vérifier si un représentant est inscrit</text>
+  <text x="58" y="362" class="val">auprès de l'AMF ?</text>
+  <line x1="48" y1="404" x2="616" y2="404" stroke="#e1e5ea"/>
+  <text x="48" y="428" class="note">En cliquant sur Transmettre, je confirme que les renseignements fournis sont exacts.</text>
+
+  <!-- Bouton actif -->
+  <rect x="48" y="446" width="170" height="42" rx="6" fill="#0b5cad"/>
+  <text x="133" y="472" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle">Transmettre</text>
+  <circle cx="226" cy="448" r="9" class="badge"/><text x="226" y="452" class="bt" text-anchor="middle">3</text>
+
+  <!-- Mention discrète -->
+  <text x="48" y="514" class="note">Ce formulaire est protégé par une vérification de sécurité automatique.</text>
+  <circle cx="428" cy="510" r="9" class="badge"/><text x="428" y="514" class="bt" text-anchor="middle">5</text>
+
+  <!-- Zone invisible du widget -->
+  <rect x="48" y="540" width="568" height="80" rx="6" fill="none" stroke="#9aa5b1" stroke-dasharray="4 4"/>
+  <text x="332" y="572" class="note" text-anchor="middle">Conteneur du widget Turnstile (rien n'est affiché :</text>
+  <text x="332" y="590" class="note" text-anchor="middle">la vérification s'exécute en arrière-plan dès le chargement)</text>
+  <circle cx="610" cy="546" r="9" class="badge"/><text x="610" y="550" class="bt" text-anchor="middle">1</text>
+
+  <!-- Panneau explicatif -->
+  <rect x="656" y="52" width="320" height="592" rx="8" fill="#ffffff" stroke="#d5dbe2"/>
+  <rect x="656" y="52" width="320" height="44" rx="8" fill="#137333"/>
+  <rect x="656" y="80" width="320" height="16" fill="#137333"/>
+  <text x="676" y="80" font-size="14" font-weight="700" fill="#ffffff">Scénario 1 — Parcours normal</text>
+
+  <text x="676" y="126" class="h">Comportement attendu</text>
+  <text class="t">
+    <tspan x="676" y="150">1. Au chargement de la page, la</tspan>
+    <tspan x="692" dy="16">vérification démarre en arrière-plan.</tspan>
+    <tspan x="692" dy="16">Rien n'est affiché.</tspan>
+    <tspan x="676" dy="22">2. Le jeton est obtenu en quelques</tspan>
+    <tspan x="692" dy="16">secondes, pendant que le client saisit.</tspan>
+    <tspan x="676" dy="22">3. Le bouton Transmettre est toujours</tspan>
+    <tspan x="692" dy="16">actif. Au clic, la soumission est</tspan>
+    <tspan x="692" dy="16">immédiate.</tspan>
+    <tspan x="676" dy="22">4. Le serveur valide le jeton auprès de</tspan>
+    <tspan x="692" dy="16">Cloudflare, puis affiche la page de</tspan>
+    <tspan x="692" dy="16">confirmation.</tspan>
+    <tspan x="676" dy="22">5. Mention discrète (texte à valider</tspan>
+    <tspan x="692" dy="16">avec le juridique / Loi 25).</tspan>
+  </text>
+
+  <!-- Ligne de temps -->
+  <text x="676" y="458" class="h">Ligne de temps</text>
+  <line x1="690" y1="480" x2="690" y2="612" stroke="#137333" stroke-width="2"/>
+  <circle cx="690" cy="484" r="5" fill="#137333"/>
+  <text x="704" y="488" class="t">0 s — page chargée, vérification lancée</text>
+  <circle cx="690" cy="518" r="5" fill="#137333"/>
+  <text x="704" y="522" class="t">≈ 1-3 s — jeton prêt (invisible)</text>
+  <circle cx="690" cy="552" r="5" fill="#137333"/>
+  <text x="704" y="556" class="t">≈ 60 s — clic sur Transmettre</text>
+  <circle cx="690" cy="586" r="5" fill="#137333"/>
+  <text x="704" y="590" class="t">+ &lt; 1 s — validation serveur</text>
+  <circle cx="690" cy="612" r="5" fill="#137333"/>
+  <text x="704" y="616" class="t">Page de confirmation</text>
+</svg>

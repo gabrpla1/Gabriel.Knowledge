@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660" font-family="Segoe UI, Arial, sans-serif">
+  <style>
+    .lbl{font-size:12px;fill:#3a4654;font-weight:600}
+    .inp{fill:#ffffff;stroke:#b8c1cc;stroke-width:1}
+    .auto{fill:#e8f0fe;stroke:#8ab4f8;stroke-width:1}
+    .val{font-size:13px;fill:#1d2b3a}
+    .note{font-size:11px;fill:#5f6b7a}
+    .h{font-size:13px;font-weight:700;fill:#1d2b3a}
+    .t{font-size:12px;fill:#2f3b48}
+  </style>
+  <rect width="1000" height="660" fill="#eef1f4"/>
+  <rect width="1000" height="36" fill="#dfe3e8"/>
+  <circle cx="18" cy="18" r="6" fill="#ff5f57"/>
+  <circle cx="38" cy="18" r="6" fill="#febc2e"/>
+  <circle cx="58" cy="18" r="6" fill="#28c840"/>
+  <rect x="84" y="8" width="556" height="20" rx="10" fill="#ffffff"/>
+  <text x="98" y="22" font-size="11" fill="#5f6b7a">https://portail-anonyme.exemple/DemandeInformationGenerale</text>
+
+  <!-- Formulaire -->
+  <rect x="24" y="52" width="616" height="592" rx="8" fill="#ffffff" stroke="#d5dbe2"/>
+  <text x="48" y="86" font-size="18" font-weight="600" fill="#1d2b3a">Demande d'information générale</text>
+  <text x="48" y="106" class="note">* Champs obligatoires</text>
+  <text x="616" y="106" class="note" text-anchor="end" fill="#1a73e8">Rempli automatiquement par le navigateur</text>
+
+  <text x="48" y="136" class="lbl">Prénom *</text>
+  <rect x="48" y="142" width="280" height="30" rx="4" class="auto"/>
+  <text x="58" y="162" class="val">Marie</text>
+  <text x="344" y="136" class="lbl">Nom *</text>
+  <rect x="344" y="142" width="272" height="30" rx="4" class="auto"/>
+  <text x="354" y="162" class="val">Tremblay</text>
+  <text x="48" y="196" class="lbl">Courriel *</text>
+  <rect x="48" y="202" width="280" height="30" rx="4" class="auto"/>
+  <text x="58" y="222" class="val">marie.tremblay@exemple.ca</text>
+  <text x="344" y="196" class="lbl">Téléphone *</text>
+  <rect x="344" y="202" width="272" height="30" rx="4" class="auto"/>
+  <text x="354" y="222" class="val">514 555-0123</text>
+  <text x="48" y="256" class="lbl">Code postal *</text>
+  <rect x="48" y="262" width="280" height="30" rx="4" class="auto"/>
+  <text x="58" y="282" class="val">H2X 1Y4</text>
+  <text x="48" y="316" class="lbl">Votre question *</text>
+  <rect x="48" y="322" width="568" height="64" rx="4" class="inp"/>
+  <text x="58" y="344" class="val">Comment vérifier si un représentant est inscrit</text>
+  <text x="58" y="362" class="val">auprès de l'AMF ?</text>
+  <line x1="48" y1="404" x2="616" y2="404" stroke="#e1e5ea"/>
+  <text x="48" y="428" class="note">En cliquant sur Transmettre, je confirme que les renseignements fournis sont exacts.</text>
+
+  <!-- Bouton désactivé -->
+  <rect x="48" y="446" width="170" height="42" rx="6" fill="#d3d8de"/>
+  <text x="133" y="472" font-size="14" font-weight="600" fill="#8a949f" text-anchor="middle">Transmettre</text>
+  <!-- Curseur interdit -->
+  <circle cx="232" cy="482" r="11" fill="#ffffff" stroke="#c5221f" stroke-width="2.5"/>
+  <line x1="224" y1="490" x2="240" y2="474" stroke="#c5221f" stroke-width="2.5"/>
+  <!-- Point d'interrogation client -->
+  <circle cx="300" cy="467" r="16" fill="#fff4e5" stroke="#f29900"/>
+  <text x="300" y="473" font-size="18" font-weight="700" fill="#b06000" text-anchor="middle">?</text>
+  <text x="324" y="463" class="t">Aucun message :</text>
+  <text x="324" y="479" class="t">pourquoi je ne peux pas transmettre ?</text>
+
+  <!-- Croix "à éviter" -->
+  <rect x="48" y="540" width="568" height="80" rx="6" fill="#fdecea" stroke="#d93025" stroke-dasharray="6 4"/>
+  <text x="332" y="574" font-size="16" font-weight="700" fill="#c5221f" text-anchor="middle">À ÉVITER</text>
+  <text x="332" y="598" class="t" text-anchor="middle">Bouton grisé tant que la vérification anti-robot n'est pas terminée</text>
+
+  <!-- Panneau explicatif -->
+  <rect x="656" y="52" width="320" height="592" rx="8" fill="#ffffff" stroke="#d5dbe2"/>
+  <rect x="656" y="52" width="320" height="44" rx="8" fill="#a50e0e"/>
+  <rect x="656" y="80" width="320" height="16" fill="#a50e0e"/>
+  <text x="676" y="80" font-size="14" font-weight="700" fill="#ffffff">À éviter — Bouton désactivé</text>
+
+  <text x="676" y="126" class="h">Situation</text>
+  <text class="t">
+    <tspan x="676" y="148">Le client utilise le remplissage</tspan>
+    <tspan x="676" dy="16">automatique : le formulaire est complet</tspan>
+    <tspan x="676" dy="16">en 2 secondes. La vérification n'est</tspan>
+    <tspan x="676" dy="16">pas terminée, le bouton reste grisé.</tspan>
+  </text>
+
+  <text x="676" y="236" class="h">Problèmes</text>
+  <text class="t">
+    <tspan x="676" y="258">• Le client ne comprend pas pourquoi il</tspan>
+    <tspan x="690" dy="16">ne peut pas soumettre.</tspan>
+    <tspan x="676" dy="22">• Si la vérification dépend des</tspan>
+    <tspan x="690" dy="16">événements de saisie, le remplissage</tspan>
+    <tspan x="690" dy="16">automatique peut ne jamais la lancer :</tspan>
+    <tspan x="690" dy="16">le bouton reste grisé indéfiniment.</tspan>
+    <tspan x="676" dy="22">• Un lecteur d'écran annonce</tspan>
+    <tspan x="690" dy="16">« estompé », sans explication.</tspan>
+    <tspan x="676" dy="22">• Contraste faible, difficile à percevoir.</tspan>
+    <tspan x="676" dy="22">• Contraire aux recommandations</tspan>
+    <tspan x="690" dy="16">d'accessibilité (GOV.UK Design System,</tspan>
+    <tspan x="690" dy="16">WCAG 4.1.3 — messages d'état).</tspan>
+  </text>
+
+  <text x="676" y="530" class="h">Ce que nous proposons</text>
+  <text class="t">
+    <tspan x="676" y="552">Bouton toujours actif. Si le jeton</tspan>
+    <tspan x="676" dy="16">n'est pas prêt au clic, on attend et on</tspan>
+    <tspan x="676" dy="16">l'explique (voir scénario 2).</tspan>
+  </text>
+</svg>

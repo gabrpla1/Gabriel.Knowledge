@@ -1,0 +1,97 @@
+project:
+  id: scp-portail-authentifie
+  name: Scp Portail Authentifié
+  status: migration
+  last_verified: "2026-09-10"
+
+schema_version: "1.1"
+domain: application
+path_base: knowledge-root
+solution_folder_name: Scp.PortailAuthentifie.Web
+application_root: ../Misa/Misa/App/Scp/Scp.PortailAuthentifie.Web
+
+routing:
+  application_prefixes:
+    - ../Misa/Misa/App/Scp/Scp.PortailAuthentifie.Web
+  selection: longest-specific-prefix
+  on_ambiguity: fail-closed
+
+repositories:
+  - name: scp-portail-authentifie-web
+    path: ../Misa/Misa/App/Scp/Scp.PortailAuthentifie.Web
+    scope: application
+
+exclusions:
+  - path: ../Misa/Misa/App/Scp/Scp.PortailAuthentifie.Web/NE_PAS_ARCHIVER.Scp.Extranet
+    path_windows: 'D:\dotnet2018\DPTI\Misa\Misa\App\Scp\Scp.PortailAuthentifie.Web\NE_PAS_ARCHIVER.Scp.Extranet'
+    classification: legacy
+    access: none
+    read: false
+    write: false
+    delegate: false
+    reason: Projet legacy explicitement exclu du périmètre d'analyse et de modification.
+
+memory_exclusions: []
+
+memory:
+  root: projects/Scp.PortailAuthentifie.Web
+  architecture: projects/Scp.PortailAuthentifie.Web/architecture
+  conventions: projects/Scp.PortailAuthentifie.Web/conventions
+  decisions: projects/Scp.PortailAuthentifie.Web/decisions
+  patterns: projects/Scp.PortailAuthentifie.Web/patterns
+  errors: projects/Scp.PortailAuthentifie.Web/errors
+  handoffs: projects/Scp.PortailAuthentifie.Web/handoffs
+  active: projects/Scp.PortailAuthentifie.Web/active
+  teams: projects/Scp.PortailAuthentifie.Web/teams
+
+technology:
+  language: VB.NET
+  legacy: ASP.NET WebForms
+  current_target: ASP.NET MVC 5
+  future_target: .NET 10
+
+teams:
+  - id: equipe-a
+    active_memory: projects/Scp.PortailAuthentifie.Web/active/equipe-a
+    coordination: projects/Scp.PortailAuthentifie.Web/teams/equipe-a
+  - id: equipe-b
+    active_memory: projects/Scp.PortailAuthentifie.Web/active/equipe-b
+    coordination: projects/Scp.PortailAuthentifie.Web/teams/equipe-b
+  - id: equipe-c
+    active_memory: projects/Scp.PortailAuthentifie.Web/active/equipe-c
+    coordination: projects/Scp.PortailAuthentifie.Web/teams/equipe-c
+
+skills:
+  always:
+    - project-memory-routing
+    - handoff-management
+    - security-regulatory
+  conditional:
+    - id: vbnet-mvc5-patterns
+      when: Tâche concernant un contrôleur, un ViewModel, un service ou une vue Razor VB.NET/MVC 5.
+      evidence: ASP.NET MVC 5 est déclaré comme cible actuelle dans ce manifeste.
+
+security:
+  secrets_allowed: false
+  sensitive_configuration_modification_allowed: false
+
+validation:
+  required_fields:
+    - schema_version
+    - domain
+    - path_base
+    - project.id
+    - solution_folder_name
+    - application_root
+    - routing.application_prefixes
+    - memory_exclusions
+    - memory.root
+  checks:
+    - path_base vaut exactement knowledge-root et tous les chemins relatifs du manifeste sont résolus depuis la racine de Misa.Knowledge, jamais depuis le dossier du manifeste.
+    - project.id reste en kebab-case et stable.
+    - solution_folder_name correspond exactement au dossier physique de la solution.
+    - application_root et routing.application_prefixes restent dans le périmètre déclaré.
+    - memory.root et tous les chemins memory.* utilisent le même dossier physique.
+    - exclusions et memory_exclusions sont lus avant toute recherche ou écriture.
+    - une base absente, inconnue ou incohérente avec le registre impose fail-closed.
+  on_failure: fail-closed

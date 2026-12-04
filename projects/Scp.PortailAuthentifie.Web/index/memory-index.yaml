@@ -1,0 +1,111 @@
+schema_version: "1.0"
+index_type: progressive-memory
+project_id: scp-portail-authentifie
+solution_folder_name: Scp.PortailAuthentifie.Web
+memory_root: projects/Scp.PortailAuthentifie.Web
+domain: application
+status: migration
+lifecycle_status: active
+last_verified: "2026-09-10"
+generated_at: "2026-09-23"
+
+freshness:
+  status: stale
+  classification: Inféré
+  basis: La dernière vérification du manifeste est antérieure à la date de génération de cet index.
+owner_team: null
+owner_team_status: À valider
+created_at: "2026-09-23"
+verified_at: "2026-09-23"
+review_due: null
+supersedes: null
+receipts:
+  - date: "2026-09-23"
+    result: Manifest et catégories mémoire contrôlés sans lecture du contenu applicatif.
+    reference: projects/Scp.PortailAuthentifie.Web/manifest.yaml
+known_coordination_teams:
+  - equipe-a
+  - equipe-b
+  - equipe-c
+recommended_profiles:
+  default: route-only
+  handoff: handoff
+  architecture: architecture
+  implementation: implementation
+  diagnostic: diagnostic
+
+categories:
+  - name: architecture
+    path: architecture
+    inventory_status: present
+    dated_files:
+      - architecture/2026-09-10-onboarding-summary.md
+  - name: conventions
+    path: conventions
+    inventory_status: empty
+    dated_files: []
+    markers: [.gitkeep]
+  - name: decisions
+    path: decisions
+    inventory_status: empty
+    dated_files: []
+    markers: [.gitkeep]
+  - name: patterns
+    path: patterns
+    inventory_status: present
+    dated_files:
+      - patterns/2026-09-23-playwright-fixture-intranet-neutre.md
+      - patterns/2026-09-23-playwright-signalement-incident-ferme.md
+      - patterns/2026-09-23-playwright-upload-piece-justificative-locator.md
+    markers: [.gitkeep]
+  - name: errors
+    path: errors
+    inventory_status: empty
+    dated_files: []
+    markers: [.gitkeep]
+  - name: handoffs
+    path: handoffs
+    inventory_status: empty
+    dated_files: []
+    markers: [.gitkeep]
+  - name: active
+    path: active
+    inventory_status: empty
+    dated_files: []
+    owner_teams: [equipe-a, equipe-b, equipe-c]
+    markers_by_team:
+      equipe-a: [.gitkeep]
+      equipe-b: [.gitkeep]
+      equipe-c: [.gitkeep]
+  - name: teams
+    path: teams
+    inventory_status: empty
+    dated_files: []
+    known_teams: [equipe-a, equipe-b, equipe-c]
+    markers_by_team:
+      equipe-a: [.gitkeep]
+      equipe-b: [.gitkeep]
+      equipe-c: [.gitkeep]
+
+lifecycle:
+  allowed_statuses: [draft, active, blocked, accepted, superseded, closed, expired, stale]
+  required_metadata: [status, owner_team, created_at, verified_at, review_due, supersedes, receipts]
+  append_only: true
+  convention: Les mises à jour ajoutent une entrée datée et ne réécrivent pas l'historique.
+  unknown_values: Utiliser null et classer l'information À valider plutôt que l'inventer.
+  status_semantics:
+    draft: Brouillon non validé.
+    active: Travail ou connaissance actuellement maintenu.
+    blocked: Bloqué par une condition explicitement documentée.
+    accepted: Validé pour réutilisation.
+    superseded: Remplacé par une référence ultérieure.
+    closed: Terminé et conservé pour traçabilité.
+    expired: Arrivé à échéance.
+    stale: Vérification à renouveler.
+  metadata_fields:
+    owner_team: Équipe responsable si confirmée, sinon null.
+    created_at: Date ISO de création, sinon null.
+    verified_at: Date ISO de dernière vérification, sinon null.
+    review_due: Date ISO de prochaine revue, sinon null.
+    supersedes: Référence remplacée, sinon null.
+    receipts: Preuves minimales et non sensibles des contrôles effectués.

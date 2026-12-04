@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1620" viewBox="0 0 1560 1620" font-family="Segoe UI, Arial, sans-serif">
+  <style>
+    .lbl{font-size:14px;fill:#14171b;font-weight:650}
+    .req{fill:#c62828}
+    .inp{fill:#ffffff;stroke:#aeb2b8;stroke-width:1}
+    .note{font-size:12px;fill:#647080}
+    .t13{font-size:13px;fill:#263545}
+    .t12{font-size:12px;fill:#263545}
+    .h{font-size:14px;font-weight:700;fill:#1d2b3a}
+    .a{font-size:12.5px;fill:#2f3b48}
+    .badge{fill:#e8710a}
+    .bt{font-size:11px;font-weight:700;fill:#ffffff}
+  </style>
+
+  <!-- Fond -->
+  <rect width="1560" height="1620" fill="#e9ecef"/>
+
+  <!-- ===================== Navigateur ===================== -->
+  <rect x="0" y="0" width="1200" height="1620" fill="#f5f5f7"/>
+  <rect width="1200" height="36" fill="#dfe3e8"/>
+  <circle cx="18" cy="18" r="6" fill="#ff5f57"/>
+  <circle cx="38" cy="18" r="6" fill="#febc2e"/>
+  <circle cx="58" cy="18" r="6" fill="#28c840"/>
+  <rect x="84" y="8" width="600" height="20" rx="10" fill="#ffffff"/>
+  <text x="98" y="22" font-size="11" fill="#5f6b7a">https://portail-anonyme.exemple/DemandeInformationGenerale</text>
+
+  <!-- En-tête (_FormHeader) -->
+  <rect x="0" y="36" width="1200" height="64" fill="#050505"/>
+  <text x="40" y="76" font-size="24" font-weight="800" fill="#ffbb00">AMF</text>
+  <text x="104" y="74" font-size="13" fill="#ffffff">Autorité des marchés financiers</text>
+  <text x="1160" y="74" font-size="13" fill="#ffffff" text-anchor="end" text-decoration="underline">English</text>
+
+  <!-- Hero (misa-form-hero) -->
+  <rect x="0" y="100" width="1200" height="100" fill="#ffffff"/>
+  <rect x="0" y="100" width="6" height="100" fill="#ffbb00"/>
+  <text x="40" y="145" font-size="28" font-weight="700" fill="#14171b">Demande d'information générale</text>
+  <text x="40" y="176" font-size="14" fill="#333a43">Utilisez ce formulaire pour communiquer avec nous. Il est destiné aux personnes qui n’ont pas accès aux services en ligne de l’AMF.</text>
+
+  <!-- ===================== Panneau formulaire ===================== -->
+  <rect x="40" y="224" width="760" height="1296" rx="4" fill="#ffffff" stroke="#e4e5e9"/>
+
+  <!-- Délimitation du <form> -->
+  <line x1="56" y1="292" x2="56" y2="1500" stroke="#6a3fb5" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="56" y1="292" x2="66" y2="292" stroke="#6a3fb5" stroke-width="2"/>
+  <line x1="56" y1="1500" x2="66" y2="1500" stroke="#6a3fb5" stroke-width="2"/>
+  <text x="0" y="0" font-size="11" font-weight="700" fill="#6a3fb5" transform="translate(51 960) rotate(-90)" text-anchor="middle">&lt;form method="post"&gt;</text>
+
+  <text x="76" y="268" font-size="14" font-weight="700" fill="#14171b">Les champs marqués d’un astérisque (*) sont obligatoires.</text>
+
+  <!-- 01 Vos coordonnées -->
+  <rect x="76" y="300" width="42" height="36" fill="#ffbb00"/>
+  <text x="97" y="324" font-size="16" font-weight="800" fill="#000000" text-anchor="middle">01</text>
+  <text x="132" y="327" font-size="22" font-weight="700" fill="#14171b">Vos coordonnées</text>
+
+  <text x="76" y="366" font-size="13" fill="#4a4e54">Genre <tspan class="req">*</tspan></text>
+  <circle cx="84" cy="389" r="7" fill="#ffffff" stroke="#5f6b7a" stroke-width="1.5"/>
+  <text x="98" y="394" font-size="13" fill="#14171b">Féminin</text>
+  <circle cx="170" cy="389" r="7" fill="#ffffff" stroke="#5f6b7a" stroke-width="1.5"/>
+  <text x="184" y="394" font-size="13" fill="#14171b">Masculin</text>
+
+  <text x="76" y="428" class="lbl">Prénom <tspan class="req">*</tspan></text>
+  <rect x="76" y="436" width="334" height="44" rx="3" class="inp"/>
+  <text x="430" y="428" class="lbl">Nom <tspan class="req">*</tspan></text>
+  <rect x="430" y="436" width="334" height="44" rx="3" class="inp"/>
+
+  <text x="76" y="510" class="lbl">Nom de l’entreprise</text>
+  <rect x="76" y="518" width="688" height="44" rx="3" class="inp"/>
+
+  <text x="76" y="592" class="lbl">Numéro de téléphone <tspan class="req">*</tspan></text>
+  <rect x="76" y="600" width="334" height="44" rx="3" class="inp"/>
+  <text x="430" y="592" class="lbl">Poste (facultatif)</text>
+  <rect x="430" y="600" width="334" height="44" rx="3" class="inp"/>
+
+  <text x="76" y="674" class="lbl">Courriel <tspan class="req">*</tspan></text>
+  <rect x="76" y="682" width="334" height="44" rx="3" class="inp"/>
+  <text x="430" y="674" class="lbl">Code postal <tspan class="req">*</tspan></text>
+  <rect x="430" y="682" width="334" height="44" rx="3" class="inp"/>
+
+  <!-- 02 Votre question -->
+  <rect x="76" y="770" width="42" height="36" fill="#ffbb00"/>
+  <text x="97" y="794" font-size="16" font-weight="800" fill="#000000" text-anchor="middle">02</text>
+  <text x="132" y="797" font-size="22" font-weight="700" fill="#14171b">Votre question</text>
+
+  <text x="138" y="830" font-size="13" fill="#14171b">Décrivez votre question en quelques mots afin de nous aider à bien comprendre votre demande.</text>
+  <text x="138" y="852" font-size="13" font-weight="700" fill="#14171b">Évitez d’inclure des renseignements sensibles, tels qu’un numéro de carte de crédit,</text>
+  <text x="138" y="870" font-size="13" font-weight="700" fill="#14171b">un mot de passe ou des informations bancaires.</text>
+
+  <text x="76" y="900" class="lbl">Description <tspan class="req">*</tspan></text>
+  <rect x="76" y="908" width="688" height="140" rx="3" class="inp"/>
+  <text x="764" y="1066" class="note" text-anchor="end">0 / 500</text>
+
+  <!-- Pièces jointes -->
+  <rect x="76" y="1082" width="688" height="64" fill="#f8fafc" stroke="#cbd1d9" stroke-dasharray="5 3"/>
+  <text x="92" y="1108" font-size="14" font-weight="700" fill="#14171b">Souhaitez-vous ajouter des documents?</text>
+  <text x="92" y="1128" font-size="13" fill="#647080">Jusqu’à 5 fichiers, 50 Mo maximum chacun.</text>
+  <rect x="590" y="1096" width="158" height="36" rx="4" fill="#ffffff" stroke="#0d6efd"/>
+  <text x="669" y="1119" font-size="13" fill="#0d6efd" text-anchor="middle">Ajouter des fichiers</text>
+
+  <!-- Avis de confidentialité -->
+  <rect x="76" y="1166" width="688" height="106" fill="#dce5f4"/>
+  <path d="M100 1180 l7 3 v5 c0 4.7-3 8-7 10 c-4-2-7-5.3-7-10 v-5 z" fill="none" stroke="#263545" stroke-width="1.6"/>
+  <text x="116" y="1194" font-size="15" font-weight="700" fill="#263545">Droits d’accès et de rectification</text>
+  <text class="t12">
+    <tspan x="92" y="1216">Vous pouvez consulter les renseignements personnels qui vous concernent, en obtenir une copie ou demander leur</tspan>
+    <tspan x="92" dy="16">correction s’ils sont inexacts, incomplets ou ambigus. Vous pouvez aussi faire cette demande si leur collecte, leur</tspan>
+    <tspan x="92" dy="16">communication ou leur conservation ne sont pas autorisées par la Loi sur l’accès. <tspan fill="#0d47a1" text-decoration="underline">Pour plus d’information</tspan>.</tspan>
+  </text>
+
+  <!-- ===== NOUVEAU : zone anti-robot ===== -->
+  <rect x="66" y="1292" width="708" height="128" rx="6" fill="#fff4e5" fill-opacity="0.55" stroke="#e8710a" stroke-width="2" stroke-dasharray="8 5"/>
+  <rect x="66" y="1280" width="292" height="22" rx="4" fill="#e8710a"/>
+  <text x="78" y="1295" font-size="11.5" font-weight="700" fill="#ffffff">NOUVEAU — Widget anti-robot (option A)</text>
+
+  <!-- Widget Turnstile visible (simulé, data-size="flexible") -->
+  <rect x="76" y="1310" width="688" height="65" rx="4" fill="#fafafa" stroke="#d0d7de"/>
+  <rect x="96" y="1331" width="24" height="24" rx="3" fill="#ffffff" stroke="#5f6b7a" stroke-width="1.5"/>
+  <text x="134" y="1348" font-size="14" fill="#1d2b3a">Vérifiez que vous êtes humain</text>
+  <text x="748" y="1336" font-size="10" font-weight="700" fill="#f38020" text-anchor="end">CLOUDFLARE</text>
+  <text x="748" y="1362" font-size="9" fill="#5f6b7a" text-anchor="end">Confidentialité · Conditions</text>
+  <circle cx="782" cy="1312" r="10" class="badge"/><text x="782" y="1316" class="bt" text-anchor="middle">1</text>
+
+  <!-- Zone d'erreur -->
+  <rect x="76" y="1386" width="688" height="24" rx="3" fill="none" stroke="#c62828" stroke-dasharray="3 3"/>
+  <text x="88" y="1402" font-size="11.5" font-style="italic" fill="#c62828">Zone d’erreur anti-robot (role="alert") — vide tant qu’il n’y a pas d’erreur</text>
+  <circle cx="782" cy="1398" r="10" class="badge"/><text x="782" y="1402" class="bt" text-anchor="middle">2</text>
+
+  <!-- Ligne de soumission -->
+  <text x="76" y="1460" font-size="13" fill="#14171b">En soumettant ce formulaire, vous confirmez l’exactitude</text>
+  <text x="76" y="1478" font-size="13" fill="#14171b">des informations fournies.</text>
+  <rect x="574" y="1442" width="190" height="46" rx="4" fill="#000000"/>
+  <text x="669" y="1471" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle">Envoyer la demande</text>
+  <circle cx="782" cy="1444" r="10" class="badge"/><text x="782" y="1448" class="bt" text-anchor="middle">3</text>
+
+  <!-- ===================== Colonne latérale ===================== -->
+  <rect x="830" y="224" width="330" height="242" rx="4" fill="#ffffff" stroke="#e4e5e9"/>
+  <text font-size="16" font-weight="700" fill="#14171b">
+    <tspan x="854" y="258">Vous êtes une entreprise ou un</tspan>
+    <tspan x="854" dy="20">professionnel inscrit aux services</tspan>
+    <tspan x="854" dy="20">en ligne de l’AMF?</tspan>
+  </text>
+  <text class="t12" fill="#14171b">
+    <tspan x="854" y="330">Faites votre demande à partir de votre</tspan>
+    <tspan x="854" dy="16">compte pour qu’elle soit automatiquement</tspan>
+    <tspan x="854" dy="16">associée à votre dossier.</tspan>
+    <tspan x="854" y="386">Vous éviterez ainsi de créer un compte</tspan>
+    <tspan x="854" dy="16">supplémentaire et votre demande pourra</tspan>
+    <tspan x="854" dy="16">être traitée plus efficacement.</tspan>
+    <tspan x="854" y="442">Accédez aux <tspan fill="#0d47a1" text-decoration="underline">services en ligne</tspan>.</tspan>
+  </text>
+
+  <rect x="830" y="486" width="330" height="110" rx="4" fill="#dce5f4" stroke="#d7e1f1"/>
+  <path d="M862 500 l7 3 v5 c0 4.7-3 8-7 10 c-4-2-7-5.3-7-10 v-5 z" fill="none" stroke="#14171b" stroke-width="1.6"/>
+  <text x="882" y="518" font-size="16" font-weight="700" fill="#14171b">Session sécurisée</text>
+  <text class="t12" fill="#3f4855">
+    <tspan x="882" y="544">Votre session peut expirer après une</tspan>
+    <tspan x="882" dy="16">période d’inactivité afin de protéger</tspan>
+    <tspan x="882" dy="16">vos données.</tspan>
+  </text>
+
+  <text x="830" y="624" font-size="11.5" font-weight="700" fill="#c62828">✗ Hors du &lt;form&gt; : ne pas y placer le widget</text>
+
+  <!-- Pied de page (_FormFooter) -->
+  <rect x="0" y="1550" width="1200" height="70" fill="#050505"/>
+  <text x="40" y="1590" font-size="13" fill="#ffffff">Accessibilité   ·   Conditions d'utilisation   ·   Politique de confidentialité</text>
+
+  <!-- ===================== Panneau explicatif ===================== -->
+  <rect x="1220" y="52" width="320" height="930" rx="8" fill="#ffffff" stroke="#d5dbe2"/>
+  <rect x="1220" y="52" width="320" height="44" rx="8" fill="#b06000"/>
+  <rect x="1220" y="80" width="320" height="16" fill="#b06000"/>
+  <text x="1240" y="80" font-size="14" font-weight="700" fill="#ffffff">Option A — Emplacement du widget</text>
+
+  <text x="1240" y="124" class="h">Où placer le widget visible ?</text>
+
+  <circle cx="1250" cy="150" r="10" class="badge"/><text x="1250" y="154" class="bt" text-anchor="middle">1</text>
+  <text x="1268" y="155" class="h">Widget Turnstile</text>
+  <text class="a">
+    <tspan x="1268" y="176">Dans le &lt;form&gt;, après l’avis de</tspan>
+    <tspan x="1268" dy="16">confidentialité, avant la ligne de</tspan>
+    <tspan x="1268" dy="16">soumission. Largeur flexible.</tspan>
+    <tspan x="1268" dy="16">Jeton envoyé avec le POST</tspan>
+    <tspan x="1268" dy="16">(cf-turnstile-response).</tspan>
+  </text>
+
+  <circle cx="1250" cy="270" r="10" class="badge"/><text x="1250" y="274" class="bt" text-anchor="middle">2</text>
+  <text x="1268" y="275" class="h">Zone d’erreur</text>
+  <text class="a">
+    <tspan x="1268" y="296">Message sous le widget, alimenté</tspan>
+    <tspan x="1268" dy="16">par ModelState (role="alert").</tspan>
+    <tspan x="1268" dy="16">Remplace M002_CAPTCHA_NON_VALIDE.</tspan>
+  </text>
+
+  <circle cx="1250" cy="360" r="10" class="badge"/><text x="1250" y="364" class="bt" text-anchor="middle">3</text>
+  <text x="1268" y="365" class="h">Bouton « Envoyer la demande »</text>
+  <text class="a">
+    <tspan x="1268" y="386">Toujours actif, jamais disabled.</tspan>
+    <tspan x="1268" dy="16">Le serveur valide le jeton :</tspan>
+    <tspan x="1268" dy="16">success + hostname + action.</tspan>
+  </text>
+
+  <line x1="1240" y1="444" x2="1520" y2="444" stroke="#e1e5ea"/>
+  <text x="1240" y="470" class="h">Ordre de lecture et de tabulation</text>
+  <text class="a">
+    <tspan x="1240" y="492">Coordonnées → Question → Fichiers</tspan>
+    <tspan x="1240" dy="16">→ Avis → Widget → Envoyer</tspan>
+  </text>
+
+  <line x1="1240" y1="534" x2="1520" y2="534" stroke="#e1e5ea"/>
+  <text x="1240" y="560" font-size="14" font-weight="700" fill="#c62828">À éviter</text>
+  <text class="a">
+    <tspan x="1240" y="584">✗ _FormLayout, en-tête ou pied :</tspan>
+    <tspan x="1254" dy="16">widget sur toutes les pages.</tspan>
+    <tspan x="1240" dy="24">✗ Colonne « Informations utiles » :</tspan>
+    <tspan x="1254" dy="16">hors du &lt;form&gt;, jeton non envoyé.</tspan>
+    <tspan x="1240" dy="24">✗ Haut du formulaire : case cochée</tspan>
+    <tspan x="1254" dy="16">trop tôt, jeton expiré (300 s).</tspan>
+  </text>
+
+  <line x1="1240" y1="710" x2="1520" y2="710" stroke="#e1e5ea"/>
+  <text x="1240" y="736" class="h">Demande d’assistance (à venir)</text>
+  <text class="a">
+    <tspan x="1240" y="758">Widget seulement à la dernière étape,</tspan>
+    <tspan x="1240" dy="16">après le consentement et avant la</tspan>
+    <tspan x="1240" dy="16">soumission finale (comme le legacy</tspan>
+    <tspan x="1240" dy="16">_SoumettreDemande.ascx).</tspan>
+  </text>
+
+  <line x1="1240" y1="836" x2="1520" y2="836" stroke="#e1e5ea"/>
+  <text x="1240" y="862" class="h">Mobile (≤ 480 px)</text>
+  <text class="a">
+    <tspan x="1240" y="884">Même position. Widget pleine largeur,</tspan>
+    <tspan x="1240" dy="16">bouton empilé sous le texte de</tspan>
+    <tspan x="1240" dy="16">confirmation.</tspan>
+  </text>
+
+  <text x="1240" y="966" class="note">Maquette indicative — rendu final selon le design Misa.</text>
+</svg>

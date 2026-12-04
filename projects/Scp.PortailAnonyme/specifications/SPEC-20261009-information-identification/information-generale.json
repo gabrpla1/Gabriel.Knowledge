@@ -1,0 +1,260 @@
+{
+  "schemaDescription": "Contrat documentaire généré à partir de specification.md et information-identification.xml. Ce n'est pas un schéma de transport validé : les types CLR, nullabilités, règles required et formats serveur non établis restent à valider.",
+  "generatedFrom": [
+    "specification.md",
+    "information-identification.xml"
+  ],
+  "generatedAt": "2026-11-03",
+  "contractKind": "documentary-mapping-not-wire-schema",
+  "statusLegend": {
+    "Confirmé": "visible dans les sources citées",
+    "Inféré": "comportement suggéré par helpers ou framework",
+    "À valider": "type, règle ou contrat non démontré"
+  },
+  "contract": {
+    "contractId": "Information.Identification",
+    "specification": "SPEC-20261009-information-identification",
+    "status": "partially-confirmed",
+    "technologyTarget": "À valider",
+    "model": {
+      "name": "DemandeRenseignementFormulaire",
+      "namespace": "Crm.Demandes.Anonyme.Entites.DemandeRenseignement",
+      "declarationSource": "non établie dans le dépôt applicatif"
+    },
+    "operations": [
+      {
+        "action": "Identification",
+        "method": "GET",
+        "parameters": [
+          { "name": "retour", "type": "Boolean", "default": false }
+        ],
+        "effects": [
+          "efface ModelState",
+          "vide la session du formulaire si retour=False",
+          "préserve la session si retour=True",
+          "peuple ListeSexe et ListeSujet"
+        ],
+        "status": "Confirmé"
+      },
+      {
+        "action": "Identification",
+        "method": "POST",
+        "attributes": ["HttpPost", "CaptchaValidator"],
+        "request": {
+          "transport": "soumission MVC avec model binding; enveloppe HTML et media type exacts à valider",
+          "parameters": [
+            { "name": "formulaire", "type": "DemandeRenseignementFormulaire" },
+            { "name": "captchaValid", "type": "Boolean", "source": "filtre CaptchaValidator" },
+            { "name": "captchaErrorMessage", "type": "String", "source": "filtre CaptchaValidator" }
+          ],
+          "fields": [
+            {
+              "name": "Prenom",
+              "control": "text",
+              "maxLength": 50,
+              "clrType": "non établi",
+              "required": "À valider",
+              "status": "Confirmé"
+            },
+            {
+              "name": "Nom",
+              "control": "text",
+              "maxLength": 50,
+              "clrType": "non établi",
+              "required": "À valider",
+              "status": "Confirmé"
+            },
+            {
+              "name": "NomEntreprise",
+              "control": "text",
+              "maxLength": null,
+              "maxLengthNote": "non précisée",
+              "clrType": "non établi",
+              "required": "À valider",
+              "status": "Confirmé"
+            },
+            {
+              "name": "TelephonePersonnel",
+              "control": "text",
+              "maxLength": 12,
+              "placeholder": "999 999-9999",
+              "clrType": "non établi",
+              "required": "À valider",
+              "clientTransformation": "AMF.Types.Formatter.FormatPhoneNumber(valeur, true) sur change",
+              "serverRule": "vérification croisée via EstTelephoneValide() avec TelephoneProfessionnel; format accepté non établi",
+              "status": "Confirmé"
+            },
+            {
+              "name": "TelephoneProfessionnel",
+              "control": "text",
+              "maxLength": 22,
+              "placeholder": "999 999-9999 x 9999999",
+              "clrType": "non établi",
+              "required": "À valider",
+              "clientTransformation": "AMF.Types.Formatter.FormatPhoneNumber(valeur, true) sur change",
+              "serverRule": "vérification croisée via EstTelephoneValide() avec TelephonePersonnel; règle détaillée à valider",
+              "status": "Confirmé"
+            },
+            {
+              "name": "CodePostal",
+              "control": "text",
+              "maxLength": 10,
+              "cssClass": "CodePostal",
+              "clrType": "non établi",
+              "required": "À valider",
+              "clientTransformation": "aucune dans cette vue",
+              "status": "Confirmé; format à valider"
+            },
+            {
+              "name": "AdresseCourriel",
+              "control": "text",
+              "maxLength": 100,
+              "clrType": "non établi",
+              "required": "À valider",
+              "serverRule": "syntaxe non établie",
+              "status": "Confirmé"
+            },
+            {
+              "name": "AdresseCourrielConfirmation",
+              "control": "text",
+              "maxLength": 100,
+              "clrType": "non établi",
+              "required": "À valider",
+              "comparisonRule": "aucune comparaison visible dans le contrôleur consulté",
+              "status": "Confirmé; comparaison à valider"
+            },
+            {
+              "name": "Sexe",
+              "control": "select",
+              "clrType": "non établi",
+              "required": "À valider",
+              "options": {
+                "source": "Enum.GetNames(Crm.Entites.Lead.SexeValues)",
+                "value": "nom de l'énumération",
+                "text": "nom de l'énumération"
+              },
+              "status": "Source confirmée; type à valider"
+            },
+            {
+              "name": "SujetValue",
+              "control": "select",
+              "clrType": "non établi",
+              "required": "À valider",
+              "options": {
+                "source": "ObtenirListeTypeSujet()",
+                "initialOption": "vide",
+                "filter": "motifs actifs, visibles PES, liés au sujet Information générale, sans motif parent",
+                "sort": "NomMotif",
+                "value": "identifiant du motif",
+                "text": "TexteNom"
+              },
+              "status": "Source confirmée; règles de choix à valider"
+            },
+            {
+              "name": "Question",
+              "control": "textarea",
+              "rows": 8,
+              "cols": 80,
+              "maxLength": null,
+              "maxLengthNote": "non précisée",
+              "clrType": "non établi",
+              "required": "À valider",
+              "status": "Confirmé; contraintes à valider"
+            },
+            {
+              "name": "ExistePieceJustificative",
+              "control": "radio",
+              "values": ["1", "0"],
+              "ids": ["ExistePieceJustificative_Oui", "ExistePieceJustificative_Non"],
+              "labels": { "question": "L004060", "oui": "L002010", "non": "L002011" },
+              "serverConversion": "ToEnum(Of ExistePiece)()",
+              "serverRule": "ExistePieceJustificativeValide()",
+              "clrType": "non établi",
+              "required": "À valider",
+              "status": "Type VB.NET non établi; validation croisée confirmée"
+            }
+          ],
+          "captcha": {
+            "widget": ".cf-turnstile",
+            "dataLanguage": "en si langue=en sans casse, sinon fr",
+            "dataSitekey": "lié à la clé de configuration CaptchaPublicKey; valeur non lue ni copiée",
+            "validation": "captchaValid",
+            "clientPayloadShape": "non établi"
+          },
+          "hiddenFields": [],
+          "submitButton": {
+            "label": "L004071",
+            "transport": "à valider"
+          }
+        },
+        "responses": [
+          {
+            "when": "ModelState invalide, téléphone invalide, captcha invalide ou pièce non valide",
+            "representation": "vue MVC HTML",
+            "behavior": "retourne View(formulaire) après repeuplement des listes",
+            "status": "Confirmé"
+          },
+          {
+            "when": "valide et ExistePieceJustificative = Oui",
+            "representation": "redirection MVC",
+            "destination": "PieceJustificative",
+            "behavior": "conserve le formulaire en session",
+            "status": "Confirmé"
+          },
+          {
+            "when": "valide et ExistePieceJustificative différent de Oui",
+            "representation": "redirection MVC",
+            "destination": "Confirmation",
+            "behavior": "EnvoyerDemandeAnonyme() puis redirection",
+            "status": "Confirmé"
+          }
+        ]
+      },
+      {
+        "action": "IReceptionDemandeAnonyme.Executer",
+        "request": {
+          "wrapper": "ExecuterRequest(FormulaireRenseignement)",
+          "schema": "non établi"
+        },
+        "response": {
+          "successIndicator": "NoDemande",
+          "missingIndicatorBehavior": "ajoute M008_ERREUR_CREATION_DEMANDE au ModelState; la redirection Confirmation est néanmoins observée",
+          "serviceResponseSchema": "non établi",
+          "status": "Confirmé; résultat utilisateur à valider"
+        }
+      },
+      {
+        "action": "Precedent",
+        "method": "non établie",
+        "destination": "Identification(retour=True)",
+        "status": "Confirmé"
+      }
+    ],
+    "validation": {
+      "serverChecks": [
+        { "check": "ModelState.IsValid", "status": "Confirmé" },
+        { "check": "EstTelephoneValide()", "status": "Confirmé" },
+        { "check": "captchaValid", "status": "Confirmé" },
+        { "check": "ExistePieceJustificativeValide()", "status": "Confirmé" }
+      ],
+      "requiredRules": "non établies",
+      "wireFormat": "aucun échange JSON navigateur/serveur confirmé pour cette action"
+    },
+    "messages": [
+      { "key": "M001_TELEPHONE_NON_VALIDE", "idResolved": false, "usage": "téléphones : au moins un requis", "text": "non résolu" },
+      { "key": "M002_CAPTCHA_NON_VALIDE", "idResolved": false, "usage": "captcha invalide", "text": "non résolu" },
+      { "key": "M003_PIECE_NON_VALIDE", "idResolved": false, "usage": "réponse pièce justificative absente ou invalide", "text": "non résolu" },
+      { "key": "M008_ERREUR_CREATION_DEMANDE", "idResolved": false, "usage": "service sans numéro de demande", "text": "non résolu" },
+      { "id": "M002452", "usage": "au moins un téléphone requis", "status": "Confirmé dans le libellé" },
+      { "id": "M002792", "usage": "réponse Oui/Non requise pour pièces justificatives", "status": "Confirmé dans le libellé" },
+      { "id": "M000068", "usage": "cryptogramme non valide", "status": "Confirmé dans le libellé" }
+    ],
+    "openQuestions": [
+      "Types CLR, nullabilités, annotations et règles Required du modèle DemandeRenseignementFormulaire",
+      "Enveloppe form, méthode et action effective, payload exact, notamment pour le captcha",
+      "Formats serveur téléphone, courriel, code postal et comparaison des courriels",
+      "Schéma de réponse du service IReceptionDemandeAnonyme et traitement lorsque NoDemande est absent",
+      "Technologie cible : À valider"
+    ]
+  }
+}

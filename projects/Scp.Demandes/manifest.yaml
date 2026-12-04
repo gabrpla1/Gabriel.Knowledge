@@ -1,0 +1,28 @@
+schema_version: "1.0"
+generated_at: "2026-11-06"
+path_base: knowledge-root
+
+project:
+  id: scp-demandes
+  status: migration
+
+solution_folder_name: Scp.Demandes
+domain: application
+application_root: ../Misa/Misa/App/Scp/Scp.Demandes
+
+routing:
+  application_prefixes:
+    - ../Misa/Misa/App/Scp/Scp.Demandes
+  selection: longest-specific-prefix
+  on_ambiguity: fail-closed
+
+repositories:
+  - name: Scp.Demandes
+    path: ../Misa/Misa/App/Scp/Scp.Demandes
+    scope: application
+
+memory:
+  root: projects/Scp.Demandes
+
+exclusions: []
+memory_exclusions: []

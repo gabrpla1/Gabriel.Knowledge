@@ -1,0 +1,292 @@
+{
+  "schemaDescription": "Contrat documentaire généré à partir de specification.md et demande-assistance-identification.xml. Ce n'est pas un schéma de transport validé : les types CLR, nullabilités, règles required et formats serveur non établis restent à valider.",
+  "generatedFrom": [
+    "specification.md",
+    "demande-assistance-identification.xml"
+  ],
+  "generatedAt": "2026-11-03",
+  "contractKind": "documentary-mapping-not-wire-schema",
+  "statusLegend": {
+    "Confirmé": "visible dans les sources citées",
+    "Inféré": "comportement suggéré par helpers ou framework",
+    "À valider": "type, règle ou contrat non démontré"
+  },
+  "contract": {
+    "contractId": "DemandeAssistance.Identification",
+    "specification": "SPEC-20261009-demande-assistance-identification",
+    "status": "partially-confirmed",
+    "technologyTarget": "À valider",
+    "model": {
+      "name": "Demandeur",
+      "formModel": "DemandeAssistanceFormulaire",
+      "namespace": "Crm.Demandes.Anonyme.Entites.DemandeAssistance",
+      "declarationSource": "non établie dans le dépôt applicatif"
+    },
+    "operations": [
+      {
+        "action": "Identification",
+        "method": "GET",
+        "effects": [
+          "efface ModelState",
+          "vide la session du parcours",
+          "initialise le formulaire",
+          "efface la liste de pièces de session",
+          "place en session les listes Salutation, Langue, Entités ciblées et Province",
+          "place SCPNbrOngletMaxCoDemandeur dans ViewData"
+        ],
+        "status": "Confirmé"
+      },
+      {
+        "action": "_ValiderDemandeur",
+        "method": "POST",
+        "transport": {
+          "client": "AMFSubmit / $.amf.ajax",
+          "serialization": "form.serialize() du formulaire actif uniquement",
+          "validerForm": false,
+          "mediaType": "non établi"
+        },
+        "parameters": [
+          { "name": "demandeur", "type": "Demandeur" }
+        ],
+        "request": {
+          "fields": [
+            {
+              "name": "IdSalutation",
+              "visibleControlId": "IdSalutation-idt{n}",
+              "control": "radio",
+              "options": "ObtenirListeDeroulante(Salutations)",
+              "clrType": "non établi",
+              "required": "À valider",
+              "status": "Binding confirmé; type à valider"
+            },
+            {
+              "name": "Prenom",
+              "visibleControlId": "Prenom-idt{n}",
+              "control": "text",
+              "maxLength": 50,
+              "clrType": "non établi",
+              "required": "À valider",
+              "status": "Binding et limite UI confirmés"
+            },
+            {
+              "name": "Nom",
+              "visibleControlId": "Nom-idt{n}",
+              "control": "text",
+              "maxLength": 50,
+              "clrType": "non établi",
+              "required": "À valider",
+              "status": "Binding et limite UI confirmés"
+            },
+            {
+              "name": "MemeAdresse",
+              "visibleControlId": "MemeAdresse-idt{n}",
+              "control": "checkbox",
+              "clrType": "Boolean? (inféré)",
+              "defaultWhenNullable": false,
+              "renderedWhen": "DemandeurPrincipal nul ou faux",
+              "clientBehavior": "copie l'adresse du principal, désactive les champs adresse; au décochage, vide adresse, ville et code postal et assigne une constante à Province",
+              "required": "À valider",
+              "status": "Rendu et JS confirmés; sémantique à valider"
+            },
+            {
+              "name": "AdresseLigne1",
+              "visibleControlId": "Adresse1-idt{n}",
+              "control": "text",
+              "maxLength": 70,
+              "clrType": "non établi",
+              "required": "À valider",
+              "status": "Binding et limite UI confirmés"
+            },
+            {
+              "name": "AdresseLigne2",
+              "visibleControlId": "Adresse2-idt{n}",
+              "control": "text",
+              "maxLength": 70,
+              "clrType": "non établi",
+              "required": "À valider",
+              "status": "Binding et limite UI confirmés"
+            },
+            {
+              "name": "Ville",
+              "visibleControlId": "Ville-idt{n}",
+              "control": "text",
+              "maxLength": 30,
+              "clrType": "non établi",
+              "required": "À valider",
+              "status": "Binding et limite UI confirmés"
+            },
+            {
+              "name": "CodePostal",
+              "visibleControlId": "CodePostal-idt{n}",
+              "control": "text",
+              "maxLength": 10,
+              "cssClass": "CodePostal",
+              "clientTransformation": "AMF.Types.Formatter.FormatPostalCode sur change",
+              "clrType": "non établi",
+              "required": "À valider",
+              "status": "Transformation JS confirmée; règle serveur à valider"
+            },
+            {
+              "name": "Province",
+              "visibleControlId": "Province-idt{n}",
+              "control": "select",
+              "options": "ObtenirListeDeroulante(Province)",
+              "clrType": "non établi",
+              "required": "À valider",
+              "status": "Binding confirmé"
+            },
+            {
+              "name": "TelephonePersonnel",
+              "visibleControlId": "TelephonePersonnel-idt{n}",
+              "control": "text",
+              "maxLength": 12,
+              "cssClass": "Telephone",
+              "clientTransformation": "AMF.Types.Formatter.FormatPhoneNumber(valeur, true) sur change",
+              "clrType": "non établi",
+              "required": "À valider",
+              "status": "Binding et formatage JS confirmés; format serveur à valider"
+            },
+            {
+              "name": "TelephoneProfessionnel",
+              "visibleControlId": "TelephoneProfessionnel-idt{n}",
+              "control": "text",
+              "maxLength": 22,
+              "cssClass": "Telephone",
+              "clientTransformation": "AMF.Types.Formatter.FormatPhoneNumber(valeur, true) sur change",
+              "clrType": "non établi",
+              "required": "À valider",
+              "status": "Binding et formatage JS confirmés; validation serveur à valider"
+            },
+            {
+              "name": "AdresseCourriel",
+              "visibleControlId": "AdresseCourriel-idt{n}",
+              "control": "text",
+              "maxLength": 100,
+              "inputType": "text (pas de type=email)",
+              "clrType": "non établi",
+              "required": "À valider",
+              "status": "Binding et limite UI confirmés; syntaxe à valider"
+            },
+            {
+              "name": "LangueCommunication",
+              "control": "hidden",
+              "defaultValue": "ID Anglais si UI culture en, sinon ID Français",
+              "clrType": "non établi",
+              "required": "À valider",
+              "status": "Binding confirmé; valeur initiale observée"
+            },
+            {
+              "name": "NumeroDemandeur",
+              "control": "hidden",
+              "clrType": "non établi",
+              "required": "À valider",
+              "status": "Binding confirmé; intégrité à valider"
+            },
+            {
+              "name": "DemandeurPrincipal",
+              "control": "hidden",
+              "clrType": "Boolean? (par usage)",
+              "required": "À valider",
+              "status": "Nullable confirmé par usage; autorité à valider"
+            },
+            {
+              "name": "Active",
+              "control": "hidden",
+              "clrType": "non établi",
+              "required": "À valider",
+              "status": "Binding confirmé; type à valider"
+            }
+          ],
+          "hiddenControls": [
+            {
+              "name": "SCPNbrOngletMaxCoDemandeur",
+              "source": "ObtenirValeurPilotageEntier(CodeParametre.SCPNbrOngletMaxCoDemandeur)",
+              "status": "Source confirmée; protection serveur à valider"
+            }
+          ]
+        },
+        "responses": [
+          {
+            "when": "ModelState.IsValid",
+            "representation": "JSON",
+            "body": { "EstOK": true, "Erreur": "" },
+            "status": "Confirmé"
+          },
+          {
+            "when": "ModelState invalide",
+            "representation": "HTML de _PartialDemandeur",
+            "clientEffect": "remplace le contenu du formulaire actif",
+            "status": "Confirmé"
+          }
+        ],
+        "serverBehavior": "met à jour ListeDemandeur et sauvegarde le formulaire en session; marque les autres entrées inactives"
+      },
+      {
+        "action": "_PartialDemandeur",
+        "method": "POST",
+        "purpose": "ajout d'un co-demandeur",
+        "request": {
+          "transport": "formulaire actif; champs exacts non établis",
+          "clientLimit": "bouton btnAjoutDemandeur, limité par SCPNbrOngletMaxCoDemandeur côté client"
+        },
+        "responses": [
+          {
+            "when": "succès",
+            "representation": "HTML de _PartialIdentification",
+            "status": "Confirmé"
+          },
+          {
+            "when": "échec",
+            "representation": "HTML de _PartialDemandeur",
+            "status": "Confirmé"
+          }
+        ],
+        "serverLimitCheck": "non visible dans _PartialDemandeur; à valider"
+      },
+      {
+        "action": "_SupprimerDemandeur",
+        "method": "POST",
+        "request": {
+          "parameters": [
+            { "name": "numeroDemandeur", "type": "Integer", "transport": "AJAX; transport exact à valider" }
+          ]
+        },
+        "responses": [
+          {
+            "when": "numeroDemandeur > 1",
+            "representation": "JSON",
+            "body": { "EstOK": true, "Erreur": "" },
+            "status": "Confirmé"
+          },
+          {
+            "when": "numeroDemandeur <= 1",
+            "representation": "JSON",
+            "body": { "EstOK": false, "Erreur": "Numero demandeur invalide!" },
+            "status": "Confirmé"
+          }
+        ]
+      }
+    ],
+    "validation": {
+      "serverChecks": [
+        { "check": "ModelState.IsValid dans _ValiderDemandeur", "status": "Confirmé" }
+      ],
+      "clientChecks": [
+        { "check": "AMFSubmit avec validerForm=false pour ajout et validation", "status": "Confirmé" }
+      ],
+      "requiredRules": "non établies"
+    },
+    "messages": [
+      { "key": "validationSummaryDemandeur", "usage": "résumé des erreurs", "text": "non résolu" },
+      { "key": "L010999", "usage": "introduction du résumé d'erreur", "text": "non résolu" }
+    ],
+    "openQuestions": [
+      "Types CLR exacts, nullabilités et annotations du modèle Demandeur",
+      "Règles Required et validations serveur détaillées",
+      "Media types exacts et structure complète des requêtes AJAX",
+      "Intégrité serveur des champs hidden et limite serveur de co-demandeurs",
+      "Sémantique de MemeAdresse et valeur constante de Province au décochage",
+      "Technologie cible : À valider"
+    ]
+  }
+}

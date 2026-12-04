@@ -1,0 +1,55 @@
+schema_version: "1.0"
+generated_at: "2026-10-09"
+path_base: knowledge-root
+
+project:
+  id: scp-portail-anonyme
+  solution_folder_name: Scp.PortailAnonyme
+  domain: application
+
+repositories:
+  - name: Scp.PortailAnonyme
+    path: ../Misa/Misa/App/Scp/Scp.PortailAnonyme
+  - name: Misa.Phase02
+    path: ../Misa.Phase02
+
+application_prefixes:
+  - ../Misa/Misa/App/Scp/Scp.PortailAnonyme
+  - ../Misa.Phase02/App/Demande/Web/PortailAnonyme
+  - ../Misa.Phase02/Docs/Demande/docs/08-ArchitectureLogicielle/PortailAnonyme
+  - ../Misa.Phase02/Docs/Demande/docs/05-Arbre/Demande/Interfaces
+  - ../Misa.Phase02/Docs/Demande/docs/05-Arbre/Demande/.pages
+  - ../Misa.Phase02/Docs/Demande/docs/05-Arbre/.pages
+  - ../Misa.Phase02/Docs/Demande/docs/03-Contexte/index.md
+
+status: migration
+default_reading_profile: route-only
+
+technologies:
+  source:
+    - ASP.NET MVC (System.Web.Mvc)
+    - VB.NET
+  target: null # Non précisée; à valider.
+
+teams: [] # Équipes non identifiées dans le périmètre consulté.
+
+memory:
+  root: projects/Scp.PortailAnonyme
+
+exclusions:
+  - path: ../Misa/Misa/App/Scp/Scp.PortailAnonyme/**/web.config
+    access: none
+  - path: ../Misa/Misa/App/Scp/Scp.PortailAnonyme/**/app.config
+    access: none
+  - path: ../Misa/Misa/App/Scp/Scp.PortailAnonyme/**/Parameters.xml
+    access: none
+  - path: ../Misa/Misa/App/Scp/Scp.PortailAnonyme/**/appsettings*.json
+    access: none
+  - path: ../Misa/Misa/App/Scp/Scp.PortailAnonyme/**/.env*
+    access: none
+  - path: ../Misa/Misa/App/Scp/Scp.PortailAnonyme/**/Secrets/**
+    access: none
+  - path: ../Misa/Misa/App/Scp/Scp.PortailAnonyme/Scp.PortailAnonyme.Web/Configuration/**
+    access: none
+
+memory_exclusions: []

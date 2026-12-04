@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <Styles>
+  <Style ss:ID="Header">
+   <Font ss:Bold="1"/>
+   <Interior ss:Color="#D9E1F2" ss:Pattern="Solid"/>
+   <Alignment ss:Vertical="Top" ss:WrapText="1"/>
+  </Style>
+  <Style ss:ID="Wrap">
+   <Alignment ss:Vertical="Top" ss:WrapText="1"/>
+  </Style>
+ </Styles>
+
+ <Worksheet ss:Name="Messages">
+  <Table>
+   <Column ss:Width="90" ss:StyleID="Wrap"/>
+   <Column ss:Width="380" ss:StyleID="Wrap"/>
+   <Column ss:Width="380" ss:StyleID="Wrap"/>
+   <Column ss:Width="300" ss:StyleID="Wrap"/>
+   <Column ss:Width="300" ss:StyleID="Wrap"/>
+   <Row>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">ID</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Français</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Anglais</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Proposition français</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Proposition anglais</Data></Cell>
+   </Row>
+   <Row><Cell><Data ss:Type="String">M000068</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">M002807</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">M003513</Data></Cell><Cell><Data ss:Type="String"><![CDATA[Si vous ne connaissez pas les coordonnées complètes, vous pourriez indiquer la rue ou la ville, par exemple.]]></Data></Cell><Cell><Data ss:Type="String"><![CDATA[If you don't have the full contact details, you can indicate the street or city, for example.]]></Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">M003517</Data></Cell><Cell><Data ss:Type="String"><![CDATA[Au besoin, ajoutez les documents pertinents au dépôt de votre plainte. Vous pouvez joindre jusqu’à 10&nbsp;fichiers.<br><br>Si vous êtes dans l’impossibilité de les numériser, vous pouvez les prendre en photo à l’aide d’un appareil mobile.<br><br>Si nous avons besoin de documents supplémentaires, nous communiquerons avec vous.]]></Data></Cell><Cell><Data ss:Type="String"><![CDATA[If necessary, you may attach up to 10&nbsp;supporting documents when submitting your complaint.<br><br>If you are unable to scan them, you can take a picture of them with a cell phone.<br><br>If we need additional documents, we will contact you.]]></Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">M003519</Data></Cell><Cell><Data ss:Type="String"><![CDATA[<ul><li>La taille maximale d’un fichier acceptée est de {0}&nbsp;mégaoctets.</li><li>Les extensions de fichier acceptés sont&nbsp;: {1}.</li> <li>Vous pouvez joindre jusqu’à un maximum de {2}&nbsp;fichiers.</li></ul>]]></Data></Cell><Cell><Data ss:Type="String"><![CDATA[<ul><li>The file size per attached document must be less than {0}&nbsp;megabytes to be accepted.</li><li>The following file extensions are allowed: {1}.</li><li>You may attach up to {2}&nbsp;files.</li></ul>]]></Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">M003521</Data></Cell><Cell><Data ss:Type="String"><![CDATA[Vous pourriez indiquer un de ces numéros&nbsp;:<ul><li>Numéro de certificat;</li><li>Numéro BDNI;</li><li>Numéro de client.</li></ul>Vous pourriez aussi consulter le Registre des entreprises et des individus autorisés à exercer.]]></Data></Cell><Cell><Data ss:Type="String"><![CDATA[You may provide any of the numbers below:<ul><li>Certificate no.;</li><li>NRD no.;</li><li>Client no.</li></ul>You can also consult the Register of firms and individuals authorized to practise.]]></Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">M003523</Data></Cell><Cell><Data ss:Type="String"><![CDATA[Si votre plainte vise à régler une situation entre vous et une entreprise ou un représentant, vous devez accorder les autorisations suivantes&nbsp;:<ul><li>J’autorise l’Autorité à transmettre ma plainte ainsi que les documents qui l’accompagnent, s’il y en a, à l’entreprise ou au représentant visé par la plainte;</li><li>J’autorise l’Autorité à demander à l’entreprise ou au représentant de lui transférer mon dossier, incluant les renseignements personnels me concernant, pour que l’Autorité examine le dossier et évalue l’opportunité de m’offrir ses services gratuits de conciliation ou de médiation;</li><li>J’autorise l’Autorité à transmettre mon dossier de plainte à la Commission d’accès à l’information pour toute matière qui relève de sa compétence.</li></ul>Si votre démarche vise à signaler à l’Autorité une infraction ou une situation qui vous semble douteuse, vous pouvez refuser d’accorder cette autorisation.]]></Data></Cell><Cell><Data ss:Type="String"><![CDATA[If your complaint is being made to resolve a situation between you and a firm or representative, you must grant the following authorizations to the AMF:<ul><li>I authorize the AMF to forward my complaint, together with the attached documents, if any, to the firm or representative that is the subject of the complaint.</li><li>I authorize the AMF to request that the firm or representative transfer my file to the AMF, including the personal information about me, so that the AMF may examine the file and determine whether it is appropriate to offer me free conciliation or mediation services;</li><li>I authorize the AMF to forward my complaint file to the Commission d’accès à l’information for any matter within the latter's jurisdiction.</li></ul>If you are filing this form to report an offence or a situation that seems suspicious to you, you can refuse to grant your authorization.]]></Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">M003526</Data></Cell><Cell><Data ss:Type="String"><![CDATA[Le champ '{0}' est obligatoire.]]></Data></Cell><Cell><Data ss:Type="String"><![CDATA[The '{0}' field is mandatory.]]></Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">M003532</Data></Cell><Cell><Data ss:Type="String"><![CDATA[Merci, nous avons bien reçu votre formulaire de plainte.<br><br><b>N° de demande&nbsp;: </b>{0}<br><br>Vous recevrez sous peu un courriel de confirmation de réception.<br><br>Nous communiquerons avec vous dans les prochains jours pour vous donner plus d’information à l’égard de son traitement.<br><br>]]></Data></Cell><Cell><Data ss:Type="String"><![CDATA[Thank you. We have received your complaint form.<br><br><b>Confirmation no.: </b>{0}<br><br>An e-mail confirming receipt will be received by you shortly.<br><br>We will contact you in the next few days with more information about the processing of your complaint.<br><br>]]></Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">M003620</Data></Cell><Cell><Data ss:Type="String"><![CDATA[Désolé, un problème s’est produit pendant votre session qui nous empêche de recevoir vos informations. Conservez votre fenêtre ouverte et communiquez maintenant avec notre Centre d’information (1 877 525-0337), ou recommencez un peu plus tard.]]></Data></Cell><Cell><Data ss:Type="String"><![CDATA[Sorry, a problem has occurred during your session and we are unable to receive your information. Please keep your session window open and contact the AMF Information Centre now (1-877-525-0337), or try again later.]]></Data></Cell><Cell/><Cell/></Row>
+  </Table>
+ </Worksheet>
+
+ <Worksheet ss:Name="Formulaire">
+  <Table>
+   <Column ss:Width="330" ss:StyleID="Wrap"/>
+   <Column ss:Width="350" ss:StyleID="Wrap"/>
+   <Column ss:Width="350" ss:StyleID="Wrap"/>
+   <Column ss:Width="300" ss:StyleID="Wrap"/>
+   <Column ss:Width="300" ss:StyleID="Wrap"/>
+   <Row>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Champ / section</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Libellé français</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Libellé anglais</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Proposition français</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Proposition anglais</Data></Cell>
+   </Row>
+   <Row><Cell><Data ss:Type="String">[Titre de page, gabarit] H1 (L010679)</Data></Cell><Cell><Data ss:Type="String">Formuler une plainte</Data></Cell><Cell><Data ss:Type="String">Make a complaint</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Section, étape] Identification (L010707)</Data></Cell><Cell><Data ss:Type="String">Identification</Data></Cell><Cell><Data ss:Type="String">Identification</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Section, étape] Résumé de la situation (L010713)</Data></Cell><Cell><Data ss:Type="String">Résumé de la situation</Data></Cell><Cell><Data ss:Type="String">Summary of events</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Section, étape] Documents (L010772)</Data></Cell><Cell><Data ss:Type="String">Documents</Data></Cell><Cell><Data ss:Type="String">Documents</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Section, étape] Autorisation (L010774)</Data></Cell><Cell><Data ss:Type="String">Autorisation</Data></Cell><Cell><Data ss:Type="String">Authorization</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Section, étape] Confirmation et transmission (L010776)</Data></Cell><Cell><Data ss:Type="String">Confirmation et transmission</Data></Cell><Cell><Data ss:Type="String">Confirmation and submission</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Texte de section] Identification, titre (L011082)</Data></Cell><Cell><Data ss:Type="String">Identifiez les personnes qui formulent cette plainte</Data></Cell><Cell><Data ss:Type="String">Information about who is making this complaint</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Note de section] Identification (L011003)</Data></Cell><Cell><Data ss:Type="String">Veuillez entrer votre nom et vos coordonnées pour que nous puissions vous contacter si, par exemple, nous avons besoin de plus d’information.</Data></Cell><Cell><Data ss:Type="String">Please provide your name(s) and contact information so we can get in touch with you (e.g., if we need additional information).</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Note générale] Champs obligatoires (L010997)</Data></Cell><Cell><Data ss:Type="String">Tous les champs sont obligatoires, sauf indication contraire.</Data></Cell><Cell><Data ss:Type="String">All fields are mandatory unless otherwise indicated.</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Texte d’ajout] Deuxième demandeur (L011001)</Data></Cell><Cell><Data ss:Type="String">Si vous êtes deux&nbsp;personnes à formuler une plainte pour une même situation, ajoutez également les coordonnées de cette autre personne&nbsp;:</Data></Cell><Cell><Data ss:Type="String">If two&nbsp;people are making a complaint for the same situation, add the other person's contact information:</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Bouton] Ajouter une personne, btnAjoutDemandeur (L010763)</Data></Cell><Cell><Data ss:Type="String">Ajouter une personne</Data></Cell><Cell><Data ss:Type="String">Add a person</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Bouton] Suivant (L010703)</Data></Cell><Cell><Data ss:Type="String">Étape suivante</Data></Cell><Cell><Data ss:Type="String">Next step</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Bouton] Fermer un onglet demandeur (titre HTML « Fermer »; texte L010789 transmis à la suppression)</Data></Cell><Cell><Data ss:Type="String">Fermer</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Lien] Retour (L011027)</Data></Cell><Cell><Data ss:Type="String">Retour Assistance et plainte</Data></Cell><Cell><Data ss:Type="String">Return Assistance and Complaints</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Erreur] Introduction du résumé d’erreurs, validationSummaryDemandeur (L010999)</Data></Cell><Cell><Data ss:Type="String">Le formulaire contient les erreurs suivantes&nbsp;:</Data></Cell><Cell><Data ss:Type="String">The form contains the following errors:</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Champ] IdSalutation (radio)</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Champ] Prenom</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Champ] Nom</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Champ] MemeAdresse (checkbox), ID probable L010791</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Champ] AdresseLigne1, ID probable L010687</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Champ] AdresseLigne2</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Champ] Ville</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Champ] CodePostal</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Champ] Province (select)</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Champ] TelephonePersonnel, ID probable L010787</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Champ] TelephoneProfessionnel</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Champ] AdresseCourriel, ID probable L011037</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell><Data ss:Type="String">À valider</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Champ caché] LangueCommunication, ID probable L010745</Data></Cell><Cell><Data ss:Type="String">Sans libellé (champ caché)</Data></Cell><Cell><Data ss:Type="String">Sans libellé (champ caché)</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Champ caché] NumeroDemandeur</Data></Cell><Cell><Data ss:Type="String">Sans libellé (champ caché)</Data></Cell><Cell><Data ss:Type="String">Sans libellé (champ caché)</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Champ caché] DemandeurPrincipal</Data></Cell><Cell><Data ss:Type="String">Sans libellé (champ caché)</Data></Cell><Cell><Data ss:Type="String">Sans libellé (champ caché)</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Champ caché] Active</Data></Cell><Cell><Data ss:Type="String">Sans libellé (champ caché)</Data></Cell><Cell><Data ss:Type="String">Sans libellé (champ caché)</Data></Cell><Cell/><Cell/></Row>
+   <Row><Cell><Data ss:Type="String">[Champ caché] SCPNbrOngletMaxCoDemandeur (ViewData, limite de co-demandeurs)</Data></Cell><Cell><Data ss:Type="String">Sans libellé (champ caché)</Data></Cell><Cell><Data ss:Type="String">Sans libellé (champ caché)</Data></Cell><Cell/><Cell/></Row>
+  </Table>
+ </Worksheet>
+</Workbook>
