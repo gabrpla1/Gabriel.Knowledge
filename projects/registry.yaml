@@ -9,18 +9,18 @@ entries:
     domain: application
     path_base: knowledge-root
     application_prefixes:
-      - ../Misa/Misa/App/Scp/Scp.PortailAnonyme
-      - ../Misa.Phase02/App/Demande/Web/PortailAnonyme
-      - ../Misa.Phase02/Docs/Demande/docs/08-ArchitectureLogicielle/PortailAnonyme
-      - ../Misa.Phase02/Docs/Demande/docs/05-Arbre/Demande/Interfaces
-      - ../Misa.Phase02/Docs/Demande/docs/05-Arbre/Demande/.pages
-      - ../Misa.Phase02/Docs/Demande/docs/05-Arbre/.pages
-      - ../Misa.Phase02/Docs/Demande/docs/03-Contexte/index.md
+      - ../DPTI/Misa/Misa/App/Scp/Scp.PortailAnonyme
+      - ../DPTI/Misa.Phase02/App/Demande/Web/PortailAnonyme
+      - ../DPTI/Misa.Phase02/Docs/Demande/docs/08-ArchitectureLogicielle/PortailAnonyme
+      - ../DPTI/Misa.Phase02/Docs/Demande/docs/05-Arbre/Demande/Interfaces
+      - ../DPTI/Misa.Phase02/Docs/Demande/docs/05-Arbre/Demande/.pages
+      - ../DPTI/Misa.Phase02/Docs/Demande/docs/05-Arbre/.pages
+      - ../DPTI/Misa.Phase02/Docs/Demande/docs/03-Contexte/index.md
     repositories:
       - name: Scp.PortailAnonyme
-        path: ../Misa/Misa/App/Scp/Scp.PortailAnonyme
+        path: ../DPTI/Misa/Misa/App/Scp/Scp.PortailAnonyme
       - name: Misa.Phase02
-        path: ../Misa.Phase02
+        path: ../DPTI/Misa.Phase02
     status: migration
     default_reading_profile: route-only
   - project_id: scp-portail-authentifie

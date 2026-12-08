@@ -9,18 +9,18 @@ project:
 
 repositories:
   - name: Scp.PortailAnonyme
-    path: ../Misa/Misa/App/Scp/Scp.PortailAnonyme
+    path: ../DPTI/Misa/Misa/App/Scp/Scp.PortailAnonyme
   - name: Misa.Phase02
-    path: ../Misa.Phase02
+    path: ../DPTI/Misa.Phase02
 
 application_prefixes:
-  - ../Misa/Misa/App/Scp/Scp.PortailAnonyme
-  - ../Misa.Phase02/App/Demande/Web/PortailAnonyme
-  - ../Misa.Phase02/Docs/Demande/docs/08-ArchitectureLogicielle/PortailAnonyme
-  - ../Misa.Phase02/Docs/Demande/docs/05-Arbre/Demande/Interfaces
-  - ../Misa.Phase02/Docs/Demande/docs/05-Arbre/Demande/.pages
-  - ../Misa.Phase02/Docs/Demande/docs/05-Arbre/.pages
-  - ../Misa.Phase02/Docs/Demande/docs/03-Contexte/index.md
+  - ../DPTI/Misa/Misa/App/Scp/Scp.PortailAnonyme
+  - ../DPTI/Misa.Phase02/App/Demande/Web/PortailAnonyme
+  - ../DPTI/Misa.Phase02/Docs/Demande/docs/08-ArchitectureLogicielle/PortailAnonyme
+  - ../DPTI/Misa.Phase02/Docs/Demande/docs/05-Arbre/Demande/Interfaces
+  - ../DPTI/Misa.Phase02/Docs/Demande/docs/05-Arbre/Demande/.pages
+  - ../DPTI/Misa.Phase02/Docs/Demande/docs/05-Arbre/.pages
+  - ../DPTI/Misa.Phase02/Docs/Demande/docs/03-Contexte/index.md
 
 status: migration
 default_reading_profile: route-only
@@ -37,19 +37,19 @@ memory:
   root: projects/Scp.PortailAnonyme
 
 exclusions:
-  - path: ../Misa/Misa/App/Scp/Scp.PortailAnonyme/**/web.config
+  - path: ../DPTI/Misa/Misa/App/Scp/Scp.PortailAnonyme/**/web.config
     access: none
-  - path: ../Misa/Misa/App/Scp/Scp.PortailAnonyme/**/app.config
+  - path: ../DPTI/Misa/Misa/App/Scp/Scp.PortailAnonyme/**/app.config
     access: none
-  - path: ../Misa/Misa/App/Scp/Scp.PortailAnonyme/**/Parameters.xml
+  - path: ../DPTI/Misa/Misa/App/Scp/Scp.PortailAnonyme/**/Parameters.xml
     access: none
-  - path: ../Misa/Misa/App/Scp/Scp.PortailAnonyme/**/appsettings*.json
+  - path: ../DPTI/Misa/Misa/App/Scp/Scp.PortailAnonyme/**/appsettings*.json
     access: none
-  - path: ../Misa/Misa/App/Scp/Scp.PortailAnonyme/**/.env*
+  - path: ../DPTI/Misa/Misa/App/Scp/Scp.PortailAnonyme/**/.env*
     access: none
-  - path: ../Misa/Misa/App/Scp/Scp.PortailAnonyme/**/Secrets/**
+  - path: ../DPTI/Misa/Misa/App/Scp/Scp.PortailAnonyme/**/Secrets/**
     access: none
-  - path: ../Misa/Misa/App/Scp/Scp.PortailAnonyme/Scp.PortailAnonyme.Web/Configuration/**
+  - path: ../DPTI/Misa/Misa/App/Scp/Scp.PortailAnonyme/Scp.PortailAnonyme.Web/Configuration/**
     access: none
 
 memory_exclusions: []
