@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1060" viewBox="0 0 1440 1060" role="img" aria-labelledby="title desc">
+  <title id="title">Maquette bureau — Documentation MISA unifiée</title>
+  <desc id="desc">Page d’accueil de documentation avec recherche globale, accès par sujet, neuf domaines fonctionnels et deux entrées transversales.</desc>
+  <defs>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102a43"/>
+      <stop offset="1" stop-color="#174d68"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#102a43" flood-opacity=".08"/>
+    </filter>
+    <style>
+      text{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#15283c}
+      .muted{fill:#66788a}.small{font-size:13px}.label{font-size:12px;font-weight:700;letter-spacing:1.1px}.cardTitle{font-size:17px;font-weight:700}.body{font-size:14px}.white{fill:#fff}
+    </style>
+  </defs>
+  <rect width="1440" height="1060" fill="#f4f7fb"/>
+  <rect x="0" y="0" width="1440" height="76" fill="#fff"/>
+  <line x1="0" y1="75.5" x2="1440" y2="75.5" stroke="#e4eaf0"/>
+  <rect x="138" y="20" width="36" height="36" rx="11" fill="#137c8b"/>
+  <text x="156" y="44" text-anchor="middle" class="white" font-size="18" font-weight="800">M</text>
+  <text x="188" y="43" font-size="19" font-weight="750">MISA <tspan fill="#137c8b">Documentation</tspan></text>
+  <text x="770" y="44" font-size="14" font-weight="650">Domaines</text>
+  <text x="870" y="44" font-size="14" font-weight="650">Sujets</text>
+  <text x="950" y="44" font-size="14" font-weight="650">Guides</text>
+  <rect x="1123" y="17" width="180" height="42" rx="12" fill="#f2f6f8" stroke="#e1e9ee"/>
+  <circle cx="1145" cy="37" r="7" fill="none" stroke="#718397" stroke-width="2"/>
+  <line x1="1150" y1="42" x2="1156" y2="48" stroke="#718397" stroke-width="2"/>
+  <text x="1165" y="42" class="small muted">Rechercher…</text>
+
+  <rect x="0" y="76" width="1440" height="335" fill="url(#hero)"/>
+  <circle cx="1272" cy="136" r="170" fill="#2a7384" opacity=".15"/>
+  <circle cx="1320" cy="335" r="100" fill="#55a6a4" opacity=".10"/>
+  <text x="170" y="132" class="white label" opacity=".8">PORTAIL DOCUMENTAIRE · 11 DOMAINES</text>
+  <text x="170" y="190" class="white" font-size="42" font-weight="750">Toute la documentation,</text>
+  <text x="170" y="240" class="white" font-size="42" font-weight="750">au même endroit.</text>
+  <text x="170" y="275" class="white" font-size="16" opacity=".82">Trouvez une règle, un processus ou une information métier dans les domaines MISA.</text>
+  <rect x="170" y="302" width="850" height="66" rx="15" fill="#fff" filter="url(#shadow)"/>
+  <circle cx="203" cy="334" r="10" fill="none" stroke="#617589" stroke-width="2.5"/>
+  <line x1="210" y1="341" x2="218" y2="349" stroke="#617589" stroke-width="2.5"/>
+  <text x="238" y="340" font-size="16" class="muted">Rechercher un processus, une règle, un concept…</text>
+  <rect x="904" y="312" width="103" height="46" rx="11" fill="#137c8b"/>
+  <text x="955" y="341" text-anchor="middle" class="white" font-size="14" font-weight="700">Chercher</text>
+  <text x="170" y="392" class="white small" opacity=".72">Recherche commune dans les contenus publiés de tous les domaines</text>
+
+  <g transform="translate(170 442)">
+    <text x="0" y="0" class="label muted">EXPLORER PAR SUJET</text>
+    <g transform="translate(0 18)">
+      <rect width="148" height="44" rx="12" fill="#fff" stroke="#e1e8ef"/><text x="74" y="27" text-anchor="middle" class="body" font-weight="650">Processus</text>
+      <rect x="160" width="142" height="44" rx="12" fill="#fff" stroke="#e1e8ef"/><text x="231" y="27" text-anchor="middle" class="body" font-weight="650">Données</text>
+      <rect x="314" width="178" height="44" rx="12" fill="#fff" stroke="#e1e8ef"/><text x="403" y="27" text-anchor="middle" class="body" font-weight="650">Architecture</text>
+      <rect x="504" width="136" height="44" rx="12" fill="#fff" stroke="#e1e8ef"/><text x="572" y="27" text-anchor="middle" class="body" font-weight="650">Sécurité</text>
+      <rect x="652" width="130" height="44" rx="12" fill="#fff" stroke="#e1e8ef"/><text x="717" y="27" text-anchor="middle" class="body" font-weight="650">Essais</text>
+      <text x="814" y="27" font-size="14" font-weight="700" fill="#137c8b">Tous les sujets →</text>
+    </g>
+  </g>
+
+  <text x="170" y="553" class="label muted">DOMAINES FONCTIONNELS</text>
+  <text x="1270" y="553" text-anchor="end" class="small muted">Choisissez un domaine pour parcourir ses contenus</text>
+  <g filter="url(#shadow)">
+    <g transform="translate(170 575)"><rect width="350" height="94" rx="15" fill="#fff"/><rect x="18" y="19" width="44" height="44" rx="12" fill="#e2f4f2"/><text x="40" y="48" text-anchor="middle" font-size="20" fill="#137c8b">◉</text><text x="78" y="39" class="cardTitle">Client</text><text x="78" y="63" class="small muted">Références et concepts du domaine</text><text x="324" y="52" text-anchor="middle" font-size="20" fill="#91a2b2">›</text></g>
+    <g transform="translate(535 575)"><rect width="350" height="94" rx="15" fill="#fff"/><rect x="18" y="19" width="44" height="44" rx="12" fill="#eaf0ff"/><text x="40" y="48" text-anchor="middle" font-size="20" fill="#526fbd">◌</text><text x="78" y="39" class="cardTitle">Communication</text><text x="78" y="63" class="small muted">Références et concepts du domaine</text><text x="324" y="52" text-anchor="middle" font-size="20" fill="#91a2b2">›</text></g>
+    <g transform="translate(900 575)"><rect width="350" height="94" rx="15" fill="#fff"/><rect x="18" y="19" width="44" height="44" rx="12" fill="#fff0df"/><text x="40" y="48" text-anchor="middle" font-size="20" fill="#d28a2e">◇</text><text x="78" y="39" class="cardTitle">Demande</text><text x="78" y="63" class="small muted">Références et concepts du domaine</text><text x="324" y="52" text-anchor="middle" font-size="20" fill="#91a2b2">›</text></g>
+    <g transform="translate(170 683)"><rect width="350" height="94" rx="15" fill="#fff"/><rect x="18" y="19" width="44" height="44" rx="12" fill="#f2eaff"/><text x="40" y="48" text-anchor="middle" font-size="20" fill="#9064bc">⌂</text><text x="78" y="39" class="cardTitle">Droit d’exercice</text><text x="78" y="63" class="small muted">Références et concepts du domaine</text><text x="324" y="52" text-anchor="middle" font-size="20" fill="#91a2b2">›</text></g>
+    <g transform="translate(535 683)"><rect width="350" height="94" rx="15" fill="#fff"/><rect x="18" y="19" width="44" height="44" rx="12" fill="#e5f4e8"/><text x="40" y="48" text-anchor="middle" font-size="20" fill="#4c9761">$</text><text x="78" y="39" class="cardTitle">Finances</text><text x="78" y="63" class="small muted">Références et concepts du domaine</text><text x="324" y="52" text-anchor="middle" font-size="20" fill="#91a2b2">›</text></g>
+    <g transform="translate(900 683)"><rect width="350" height="94" rx="15" fill="#fff"/><rect x="18" y="19" width="44" height="44" rx="12" fill="#eaf4fb"/><text x="40" y="48" text-anchor="middle" font-size="20" fill="#4386ae">✦</text><text x="78" y="39" class="cardTitle">Fondation</text><text x="78" y="63" class="small muted">Références et concepts du domaine</text><text x="324" y="52" text-anchor="middle" font-size="20" fill="#91a2b2">›</text></g>
+    <g transform="translate(170 791)"><rect width="350" height="94" rx="15" fill="#fff"/><rect x="18" y="19" width="44" height="44" rx="12" fill="#fff0f0"/><text x="40" y="48" text-anchor="middle" font-size="20" fill="#c75c64">▤</text><text x="78" y="39" class="cardTitle">Gestion documentaire</text><text x="78" y="63" class="small muted">Références et concepts du domaine</text><text x="324" y="52" text-anchor="middle" font-size="20" fill="#91a2b2">›</text></g>
+    <g transform="translate(535 791)"><rect width="350" height="94" rx="15" fill="#fff"/><rect x="18" y="19" width="44" height="44" rx="12" fill="#fff7de"/><text x="40" y="48" text-anchor="middle" font-size="20" fill="#c3952b">✓</text><text x="78" y="39" class="cardTitle">Qualification</text><text x="78" y="63" class="small muted">Références et concepts du domaine</text><text x="324" y="52" text-anchor="middle" font-size="20" fill="#91a2b2">›</text></g>
+    <g transform="translate(900 791)"><rect width="350" height="94" rx="15" fill="#fff"/><rect x="18" y="19" width="44" height="44" rx="12" fill="#e6f4f5"/><text x="40" y="48" text-anchor="middle" font-size="20" fill="#32838a">◇</text><text x="78" y="39" class="cardTitle">Valeur mobilière</text><text x="78" y="63" class="small muted">Références et concepts du domaine</text><text x="324" y="52" text-anchor="middle" font-size="20" fill="#91a2b2">›</text></g>
+  </g>
+  <text x="170" y="929" class="label muted">DOCUMENTATION TRANSVERSALE</text>
+  <g transform="translate(170 947)">
+    <rect width="530" height="72" rx="14" fill="#e9f4f4" stroke="#d5e9e9"/>
+    <text x="22" y="31" font-size="16" font-weight="750">Référentiel</text><text x="22" y="52" class="small muted">Standards, pratiques et ressources partagés</text><text x="495" y="43" font-size="20" fill="#137c8b">→</text>
+    <rect x="550" width="530" height="72" rx="14" fill="#f1edfa" stroke="#e2d9f0"/>
+    <text x="572" y="31" font-size="16" font-weight="750">Sécurité</text><text x="572" y="52" class="small muted">Documentation transversale — positionnement à valider</text><text x="1045" y="43" font-size="20" fill="#7258a4">→</text>
+  </g>
+</svg>

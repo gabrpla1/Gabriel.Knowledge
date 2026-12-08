@@ -11,11 +11,6 @@ entries:
     application_prefixes:
       - ../DPTI/Misa/Misa/App/Scp/Scp.PortailAnonyme
       - ../DPTI/Misa.Phase02/App/Demande/Web/PortailAnonyme
-      - ../DPTI/Misa.Phase02/Docs/Demande/docs/08-ArchitectureLogicielle/PortailAnonyme
-      - ../DPTI/Misa.Phase02/Docs/Demande/docs/05-Arbre/Demande/Interfaces
-      - ../DPTI/Misa.Phase02/Docs/Demande/docs/05-Arbre/Demande/.pages
-      - ../DPTI/Misa.Phase02/Docs/Demande/docs/05-Arbre/.pages
-      - ../DPTI/Misa.Phase02/Docs/Demande/docs/03-Contexte/index.md
     repositories:
       - name: Scp.PortailAnonyme
         path: ../DPTI/Misa/Misa/App/Scp/Scp.PortailAnonyme
@@ -44,6 +39,28 @@ entries:
       - ../Misa/Misa/App/Scp/Scp.Demandes
     status: migration
     default_reading_profile: diagnostic
+  - project_id: misa-phase02-docs
+    classification: Confirmé
+    solution_folder_name: Misa.Phase02
+    memory_root: projects/Misa.Phase02
+    domain: application
+    path_base: knowledge-root
+    application_prefixes:
+      - ../DPTI/Misa.Phase02/Docs/Client/docs
+      - ../DPTI/Misa.Phase02/Docs/Communication/docs
+      - ../DPTI/Misa.Phase02/Docs/Demande/docs
+      - ../DPTI/Misa.Phase02/Docs/DroitExercice/docs
+      - ../DPTI/Misa.Phase02/Docs/Finances/docs
+      - ../DPTI/Misa.Phase02/Docs/Fondation/docs
+      - ../DPTI/Misa.Phase02/Docs/GestionDocumentaire/docs
+      - ../DPTI/Misa.Phase02/Docs/Qualification/docs
+      - ../DPTI/Misa.Phase02/Docs/Referentiel/docs
+      - ../DPTI/Misa.Phase02/Docs/Securite/docs
+      - ../DPTI/Misa.Phase02/Docs/ValeurMobiliere/docs
+    repositories:
+      - name: Misa.Phase02
+        path: ../DPTI/Misa.Phase02
+    default_reading_profile: route-only
 routing:
   selection: longest-specific-prefix
   on_ambiguity: fail-closed

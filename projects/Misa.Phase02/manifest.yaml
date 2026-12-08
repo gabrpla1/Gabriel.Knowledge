@@ -1,0 +1,33 @@
+schema_version: "1.0"
+generated_at: "2026-12-08"
+path_base: knowledge-root
+
+project:
+  id: misa-phase02-docs
+  solution_folder_name: Misa.Phase02
+  domain: application
+
+repositories:
+  - name: Misa.Phase02
+    path: ../DPTI/Misa.Phase02
+
+application_prefixes:
+  - ../DPTI/Misa.Phase02/Docs/Client/docs
+  - ../DPTI/Misa.Phase02/Docs/Communication/docs
+  - ../DPTI/Misa.Phase02/Docs/Demande/docs
+  - ../DPTI/Misa.Phase02/Docs/DroitExercice/docs
+  - ../DPTI/Misa.Phase02/Docs/Finances/docs
+  - ../DPTI/Misa.Phase02/Docs/Fondation/docs
+  - ../DPTI/Misa.Phase02/Docs/GestionDocumentaire/docs
+  - ../DPTI/Misa.Phase02/Docs/Qualification/docs
+  - ../DPTI/Misa.Phase02/Docs/Referentiel/docs
+  - ../DPTI/Misa.Phase02/Docs/Securite/docs
+  - ../DPTI/Misa.Phase02/Docs/ValeurMobiliere/docs
+
+default_reading_profile: route-only
+
+memory:
+  root: projects/Misa.Phase02
+
+exclusions: []
+memory_exclusions: []
