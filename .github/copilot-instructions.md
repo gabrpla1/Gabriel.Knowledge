@@ -104,6 +104,26 @@ invalide et ne confère aucun accès au chemin visé.
 4. Respecter le périmètre : uniquement les fichiers demandés.
 5. Maintenir la traçabilité des décisions et des correctifs dans la mémoire versionnée.
 
+## Conventions C# conditionnelles — Applications organisées par fonctionnalité
+
+Ces conventions s'appliquent aux projets C# Application qui adoptent une
+organisation feature-first ; elles ne sont pas imposées aux projets legacy ou
+aux projets qui suivent une autre architecture.
+
+- Organiser les tranches fonctionnelles de production sous
+  `Features/<Feature>/...`. Réserver `SharedComponents/<Capability>/` aux
+  contrats et services réellement transversaux, utilisés par plusieurs
+  fonctionnalités. Garder chaque commande CQRS, son handler et son résultat
+  dans la fonctionnalité propriétaire.
+- Placer les tests dans des projets séparés et adaptés à la couche testée.
+  Choisir le projet selon le comportement vérifié et sa frontière de dépendances,
+  plutôt que seulement selon le système concerné. Dans cette famille
+  d'applications, les exemples sont `Application.Tests` pour les tests unitaires
+  Application, `Infrastructure.Tests` pour les tests de la couche Infrastructure,
+  `Application.TestsIntegration` pour les tests d'intégration et `Web.Tests` pour
+  les endpoints et filtres Web. Les tests d'intégration ICAP externes restent
+  opt-in et sont ignorés par défaut.
+
 ## Profils et budgets de contexte
 
 Pour le domaine application routé, utiliser le profil minimal pertinent :
